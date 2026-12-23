@@ -38,3 +38,15 @@ The tracked catalogue now prioritizes seven electronic component groups (process
 Procurement channels are external search links: DigiKey Australia, Mouser Australia, element14 Australia, eBay Australia (active and sold), Solar Juice, AC Solar Warehouse and Tradezone. Enter a part number to generate concurrent research links. No seller listing/transaction records, private trade quotes, or distributor market share are claimed. DigiKey, Mouser and element14 have official interfaces, but require authorization before automated data can be fetched. Vendor terms must be checked before any public data republication.
 
 The Australian Clean Energy Regulator (CER) public small-scale installation postcode data is checked with the daily trade refresh. Source: https://cer.gov.au/markets/reports-and-data/small-scale-installation-postcode-data. Counts are registered systems, not sales, installed stock or unique households, and the 12-month certificate creation period means recent observations are incomplete. The solar battery program starts July 2025. The app shows annual battery registrations by state and annual solar PV registrations as separate demand evidence.
+
+## Live Mouser lookup (local only)
+The basic Mouser Search API integration is implemented in `mouser_lookup.py`. It supports a single Mouser part-number or keyword search (including manufacturer model terms) and displays vendor-provided part descriptions, manufacturer, availability, lead time, minimum quantity, price breaks and product/datasheet links as returned. It does not place orders, scrape pages, cache, log, prefetch or persist data. The server binds to loopback only and the browser receives no API key. The public GitHub Pages site continues to link out while credentials are pending.
+
+1. Create or sign in to a MyMouser account and [request Search API access](https://my.mouser.com/en/apihome/). Read the [API terms](https://au.mouser.com/en/apiterms/). An approved key and permitted use are required.
+2. Clone/download this repository locally. In Terminal, change into `projects/au-trade-radar`.
+3. Run `python3 mouser_lookup.py`. Paste your approved key at the hidden terminal prompt (never into the repository, a public web page, or chat).
+4. Open `http://127.0.0.1:8766` on the same device. Search a part, e.g. STM32F103C8T6. Stop the process with Ctrl+C when done.
+
+The vendor terms restrict recording, caching, prefetching and bulk downloading content (including data snapshots). For that reason the scheduled public-data refresh **does not call Mouser**, regardless of whether a key exists. API output is displayed only on demand in the local session and not committed to GitHub or published as artifacts. Currency is shown exactly as returned by Mouser, rather than assuming AUD. Always verify quotes and supplier terms directly.
+
+Validation: `python -m unittest test_collect test_mouser -v` (fixture-based checks, no real API call); the scheduled job runs these tests and refreshes public sources only. Actual vendor integration remains unverified until an approved API key is supplied. No secret is required for the public-data workflow.

@@ -1,10 +1,277 @@
 [
- {"id":"compute","hs":"847150","sitc":"752","name":"Processing units / servers","zh":"服务器与计算设备","group":"AI hardware","keywords":["server","gpu","graphics card","ai chip","data centre","data center","nvidia"],"audience":["Data centres and cloud providers","Enterprise IT teams","AI developers and system integrators"],"risks":["AI-specific demand cannot be isolated from this HS code","Check power, cooling, warranty and local support"]},
- {"id":"laptop","hs":"847130","sitc":"752","name":"Portable computers","zh":"笔记本电脑","group":"Electronics","keywords":["laptop","macbook","notebook computer","chromebook"],"audience":["Students and educators","Hybrid workers","SME IT buyers"],"risks":["Model obsolescence and price erosion","Check warranty, chargers and repair support"]},
- {"id":"phone","hs":"851713","sitc":"764","name":"Smartphones","zh":"智能手机","group":"Electronics","keywords":["smartphone","iphone","galaxy phone","pixel phone"],"audience":["General consumers","Mobile professionals","Retailers and carriers"],"risks":["Release-cycle volatility","Check network compatibility and warranty"]},
- {"id":"battery","hs":"850760","sitc":"778","name":"Lithium-ion accumulators","zh":"锂离子蓄电池","group":"Clean energy","keywords":["lithium battery","lithium-ion","home battery","battery storage","power station"],"audience":["Home energy installers","Solar and storage retailers","Industrial equipment integrators"],"risks":["Dangerous goods freight and testing","Includes non-solar and industrial batteries"]},
- {"id":"solar","hs":"854143","sitc":"776","name":"Photovoltaic modules / panels","zh":"太阳能光伏组件","group":"Clean energy","keywords":["solar panel","solar panels","photovoltaic"],"audience":["Residential solar installers","Commercial energy project buyers","Energy wholesalers"],"risks":["Panel quality, certifications and warranty","Broad semiconductor category forecast is not PV-specific"]},
- {"id":"power","hs":"850440","sitc":"771","name":"Static converters / power electronics","zh":"电源转换器与逆变设备","group":"Clean energy","keywords":["inverter","solar inverter","power adapter","power converter"],"audience":["Solar installers","Industrial electronics buyers","IT and telecom infrastructure operators"],"risks":["Code includes non-solar converters","Check compatibility, compliance and installation needs"]},
- {"id":"network","hs":"851762","sitc":"764","name":"Networking / data transmission devices","zh":"网络及数据传输设备","group":"AI hardware","keywords":["wifi router","wi-fi router","network switch","mesh wifi","starlink"],"audience":["Enterprise IT and MSPs","Data centre operators","Home networking customers"],"risks":["Technology refresh and security updates","Includes many non-AI devices"]},
- {"id":"otherbattery","hs":"850780","sitc":"778","name":"Other electric accumulators","zh":"其他电蓄电池","group":"Clean energy","keywords":["rechargeable battery","sodium ion battery","sodium-ion battery"],"audience":["Specialist battery distributors","Equipment manufacturers","Industrial maintenance teams"],"risks":["Mixed battery chemistries; verify exact classification","Transport handling and safety documentation"]}
+  {
+    "id": "compute",
+    "hs": "847150",
+    "sitc": "752",
+    "name": "Processing units / servers",
+    "zh": "服务器与计算设备",
+    "group": "AI hardware",
+    "keywords": [
+      "server",
+      "gpu",
+      "graphics card",
+      "ai chip",
+      "data centre",
+      "data center",
+      "nvidia"
+    ],
+    "audience": [
+      "Data centres and cloud providers",
+      "Enterprise IT teams",
+      "AI developers and system integrators"
+    ],
+    "risks": [
+      "AI-specific demand cannot be isolated from this HS code",
+      "Check power, cooling, warranty and local support"
+    ]
+  },
+  {
+    "id": "battery",
+    "hs": "850760",
+    "sitc": "778",
+    "name": "Lithium-ion accumulators",
+    "zh": "锂离子蓄电池",
+    "group": "Clean energy",
+    "keywords": [
+      "lithium battery",
+      "lithium-ion",
+      "home battery",
+      "battery storage",
+      "power station"
+    ],
+    "audience": [
+      "Home energy installers",
+      "Solar and storage retailers",
+      "Industrial equipment integrators"
+    ],
+    "risks": [
+      "Dangerous goods freight and testing",
+      "Includes non-solar and industrial batteries"
+    ]
+  },
+  {
+    "id": "solar",
+    "hs": "854143",
+    "sitc": "776",
+    "name": "Photovoltaic modules / panels",
+    "zh": "太阳能光伏组件",
+    "group": "Clean energy",
+    "keywords": [
+      "solar panel",
+      "solar panels",
+      "photovoltaic"
+    ],
+    "audience": [
+      "Residential solar installers",
+      "Commercial energy project buyers",
+      "Energy wholesalers"
+    ],
+    "risks": [
+      "Panel quality, certifications and warranty",
+      "Broad semiconductor category forecast is not PV-specific"
+    ]
+  },
+  {
+    "id": "power",
+    "hs": "850440",
+    "sitc": "771",
+    "name": "Static converters / power electronics",
+    "zh": "电源转换器与逆变设备",
+    "group": "Clean energy",
+    "keywords": [
+      "inverter",
+      "solar inverter",
+      "power adapter",
+      "power converter"
+    ],
+    "audience": [
+      "Solar installers",
+      "Industrial electronics buyers",
+      "IT and telecom infrastructure operators"
+    ],
+    "risks": [
+      "Code includes non-solar converters",
+      "Check compatibility, compliance and installation needs"
+    ]
+  },
+  {
+    "id": "otherbattery",
+    "hs": "850780",
+    "sitc": "778",
+    "name": "Other electric accumulators",
+    "zh": "其他电蓄电池",
+    "group": "Clean energy",
+    "keywords": [
+      "rechargeable battery",
+      "sodium ion battery",
+      "sodium-ion battery"
+    ],
+    "audience": [
+      "Specialist battery distributors",
+      "Equipment manufacturers",
+      "Industrial maintenance teams"
+    ],
+    "risks": [
+      "Mixed battery chemistries; verify exact classification",
+      "Transport handling and safety documentation"
+    ]
+  },
+  {
+    "id": "processors",
+    "hs": "854231",
+    "sitc": "776",
+    "name": "Processors and controllers",
+    "zh": "处理器与控制芯片",
+    "group": "Components",
+    "keywords": [
+      "microcontroller",
+      "microcontrollers",
+      "semiconductor",
+      "processor",
+      "esp32",
+      "stm32",
+      "risc-v"
+    ],
+    "audience": [
+      "Embedded design engineers",
+      "Industrial equipment OEMs",
+      "AI and IoT device manufacturers"
+    ],
+    "risks": [
+      "HS includes all processor and controller ICs, not only AI accelerators",
+      "Verify part number, lifecycle, lead time and authorized distribution"
+    ]
+  },
+  {
+    "id": "memory",
+    "hs": "854232",
+    "sitc": "776",
+    "name": "Memory integrated circuits",
+    "zh": "存储芯片",
+    "group": "Components",
+    "keywords": [
+      "memory chip",
+      "dram",
+      "nand flash",
+      "memory semiconductor"
+    ],
+    "audience": [
+      "Computer and embedded OEMs",
+      "Data centre supply-chain buyers",
+      "Electronics manufacturers"
+    ],
+    "risks": [
+      "Check memory generation, density, temperature rating and contract pricing"
+    ]
+  },
+  {
+    "id": "ic",
+    "hs": "854239",
+    "sitc": "776",
+    "name": "Other integrated circuits",
+    "zh": "其他集成电路",
+    "group": "Components",
+    "keywords": [
+      "integrated circuit",
+      "analog chip",
+      "power management ic",
+      "pmic"
+    ],
+    "audience": [
+      "PCB assembly firms",
+      "Industrial electronics OEMs",
+      "Power electronics designers"
+    ],
+    "risks": [
+      "Mixed IC types and applications; check exact part and manufacturer"
+    ]
+  },
+  {
+    "id": "transistor",
+    "hs": "854129",
+    "sitc": "776",
+    "name": "Other transistors",
+    "zh": "功率及其他晶体管",
+    "group": "Components",
+    "keywords": [
+      "mosfet",
+      "igbt",
+      "power transistor",
+      "sic transistor"
+    ],
+    "audience": [
+      "Inverter designers",
+      "Power supply manufacturers",
+      "Industrial motor drive engineers"
+    ],
+    "risks": [
+      "Includes multiple transistor technologies; not SiC-only",
+      "Verify voltage rating, loss, thermal design and authenticity"
+    ]
+  },
+  {
+    "id": "pcb",
+    "hs": "853400",
+    "sitc": "772",
+    "name": "Printed circuits",
+    "zh": "印刷电路板 PCB",
+    "group": "Components",
+    "keywords": [
+      "printed circuit board",
+      "pcb board",
+      "pcb manufacturing"
+    ],
+    "audience": [
+      "Electronics OEMs",
+      "Contract electronics manufacturers",
+      "Prototyping engineers"
+    ],
+    "risks": [
+      "Bare printed circuits; assembled boards may classify separately",
+      "Check board layers, material specification and quality"
+    ]
+  },
+  {
+    "id": "capacitor",
+    "hs": "853224",
+    "sitc": "778",
+    "name": "Multilayer ceramic capacitors",
+    "zh": "多层陶瓷电容 MLCC",
+    "group": "Components",
+    "keywords": [
+      "mlcc",
+      "ceramic capacitor",
+      "multilayer capacitor"
+    ],
+    "audience": [
+      "PCB assembly plants",
+      "Automotive and industrial electronics buyers",
+      "Power circuit designers"
+    ],
+    "risks": [
+      "Confirm dielectric, voltage, capacitance under DC bias and package"
+    ]
+  },
+  {
+    "id": "connectors",
+    "hs": "853669",
+    "sitc": "772",
+    "name": "Plugs and sockets ≤1,000V",
+    "zh": "电子连接器及插座",
+    "group": "Components",
+    "keywords": [
+      "electrical connector",
+      "pcb connector",
+      "terminal connector"
+    ],
+    "audience": [
+      "Industrial automation integrators",
+      "Power equipment assemblers",
+      "Electronics repair and OEM teams"
+    ],
+    "risks": [
+      "Wide electrical connector category, not exclusively PCB connectors",
+      "Check ratings and environmental requirements"
+    ]
+  }
 ]

@@ -1,0 +1,333 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Supply Chain Analytics | SQL Report</title><style>
+    *{box-sizing:border-box}body{margin:0;background:#edf3f5;color:#1b2b3b;font:15px/1.6 system-ui,sans-serif}main{max-width:1120px;margin:auto;padding:28px}nav{display:flex;gap:20px;flex-wrap:wrap;margin-bottom:20px}a{color:#087f83}header{background:#143e55;color:#fff;padding:28px;border-radius:16px}header p{color:#d6e7ee;margin:0}h1{font-size:clamp(25px,4vw,38px);line-height:1.15;margin:0 0 12px}h2{font-size:20px;margin:0 0 10px}.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:20px}article,section{background:#fff;border:1px solid #dce6eb;border-radius:12px;padding:20px}small{color:#657785}strong{display:block;font-size:27px;letter-spacing:-1px}section{margin-top:16px;overflow:auto}table{width:100%;border-collapse:collapse;font-size:13px;white-space:nowrap;text-align:left}th,td{padding:10px;border-bottom:1px solid #dce6eb;text-align:left}th{color:#657785}.barrow{display:grid;grid-template-columns:130px 1fr 65px;align-items:center;gap:12px;margin:12px 0;font-size:13px}.track{height:12px;background:#edf3f5;border-radius:8px;overflow:hidden}.track div{height:100%;background:#087f83}.muted{color:#657785}li{margin:10px 0}footer{margin-top:20px;color:#657785}@media(max-width:600px){main{padding:14px}.barrow{grid-template-columns:100px 1fr 55px}}
+    </style></head><body><main><nav><a href="index.html">← Interactive dashboard</a><a href="queries.sql">SQL queries</a><a href="analytics.py">Python pipeline</a></nav><header><h1>Supply Chain Analytics</h1><p>Python · Pandas · SQLite | Full dataset report · Synthetic data only</p></header><div class="kpis"><article><small>Orders</small><strong>360</strong></article><article><small>On-time</small><strong>49.7%</strong></article><article><small>OTIF</small><strong>45.0%</strong></article><article><small>Unit fill rate</small><strong>95.8%</strong></article><article><small>Avg delivery</small><strong>5.3 days</strong></article></div>
+    <section><h2>Decision brief</h2><ol><li><b>Service reliability:</b> 181 of 198 OTIF-failing orders were late. Compare delivery delay with quantity shortages; this is descriptive, not a causal attribution.</li><li><b>Supplier focus:</b> Summit Trade has the lowest OTIF among suppliers with at least 20 orders (16.9%; n=89). Investigate lead-time assumptions and dispatch reliability.</li><li><b>Inventory:</b> 4 of 16 SKUs are at or below the reorder point. Review SKU-14 first (largest buffer shortfall, -69 units relative to threshold). Reorder alerts are not purchase quantities.</li></ol></section>
+    <section><h2>Supplier service performance</h2><p class="muted">OTIF by supplier; the table retains sample sizes and delay evidence.</p><div class="barrow"><span>Summit Trade</span><div class="track"><div style="width:16.9%"></div></div><b>16.9%</b></div><div class="barrow"><span>Harbour Logistics</span><div class="track"><div style="width:52.7%"></div></div><b>52.7%</b></div><div class="barrow"><span>Atlas Supply</span><div class="track"><div style="width:53.3%"></div></div><b>53.3%</b></div><div class="barrow"><span>Pacific Goods</span><div class="track"><div style="width:57.0%"></div></div><b>57.0%</b></div><table class="dataframe data">
+  <thead>
+    <tr style="text-align: right;">
+      <th>supplier</th>
+      <th>orders</th>
+      <th>on_time</th>
+      <th>otif</th>
+      <th>fill_rate</th>
+      <th>late</th>
+      <th>avg_delay_days</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Summit Trade</td>
+      <td>89</td>
+      <td>19.1%</td>
+      <td>16.9%</td>
+      <td>95.2%</td>
+      <td>72</td>
+      <td>1.66</td>
+    </tr>
+    <tr>
+      <td>Harbour Logistics</td>
+      <td>93</td>
+      <td>60.2%</td>
+      <td>52.7%</td>
+      <td>95.8%</td>
+      <td>37</td>
+      <td>0.88</td>
+    </tr>
+    <tr>
+      <td>Atlas Supply</td>
+      <td>92</td>
+      <td>56.5%</td>
+      <td>53.3%</td>
+      <td>97.3%</td>
+      <td>40</td>
+      <td>0.93</td>
+    </tr>
+    <tr>
+      <td>Pacific Goods</td>
+      <td>86</td>
+      <td>62.8%</td>
+      <td>57.0%</td>
+      <td>94.6%</td>
+      <td>32</td>
+      <td>0.76</td>
+    </tr>
+  </tbody>
+</table></section>
+    <section><h2>Why orders miss OTIF</h2><p class="muted">Mutually exclusive outcomes, one row per order.</p><table class="dataframe data">
+  <thead>
+    <tr style="text-align: right;">
+      <th>outcome</th>
+      <th>orders</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Late only</td>
+      <td>169</td>
+    </tr>
+    <tr>
+      <td>On time and in full</td>
+      <td>162</td>
+    </tr>
+    <tr>
+      <td>Short shipment only</td>
+      <td>17</td>
+    </tr>
+    <tr>
+      <td>Late and short shipment</td>
+      <td>12</td>
+    </tr>
+  </tbody>
+</table></section>
+    <section><h2>Monthly trend</h2><table class="dataframe data">
+  <thead>
+    <tr style="text-align: right;">
+      <th>month</th>
+      <th>orders</th>
+      <th>otif</th>
+      <th>on_time</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2026-01</td>
+      <td>62</td>
+      <td>45.2%</td>
+      <td>50.0%</td>
+    </tr>
+    <tr>
+      <td>2026-02</td>
+      <td>60</td>
+      <td>45.0%</td>
+      <td>50.0%</td>
+    </tr>
+    <tr>
+      <td>2026-03</td>
+      <td>54</td>
+      <td>46.3%</td>
+      <td>48.1%</td>
+    </tr>
+    <tr>
+      <td>2026-04</td>
+      <td>61</td>
+      <td>41.0%</td>
+      <td>47.5%</td>
+    </tr>
+    <tr>
+      <td>2026-05</td>
+      <td>61</td>
+      <td>50.8%</td>
+      <td>52.5%</td>
+    </tr>
+    <tr>
+      <td>2026-06</td>
+      <td>62</td>
+      <td>41.9%</td>
+      <td>50.0%</td>
+    </tr>
+  </tbody>
+</table></section>
+    <section><h2>Replenishment review</h2><table class="dataframe data">
+  <thead>
+    <tr style="text-align: right;">
+      <th>sku</th>
+      <th>category</th>
+      <th>supplier</th>
+      <th>on_hand</th>
+      <th>reorder_point</th>
+      <th>buffer_units</th>
+      <th>days_cover</th>
+      <th>status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>SKU-14</td>
+      <td>Electronics</td>
+      <td>Harbour Logistics</td>
+      <td>39</td>
+      <td>108</td>
+      <td>-69</td>
+      <td>4.3</td>
+      <td>Review</td>
+    </tr>
+    <tr>
+      <td>SKU-13</td>
+      <td>Electronics</td>
+      <td>Summit Trade</td>
+      <td>72</td>
+      <td>137</td>
+      <td>-65</td>
+      <td>4.0</td>
+      <td>Review</td>
+    </tr>
+    <tr>
+      <td>SKU-22</td>
+      <td>Home &amp; Living</td>
+      <td>Pacific Goods</td>
+      <td>113</td>
+      <td>158</td>
+      <td>-45</td>
+      <td>7.5</td>
+      <td>Review</td>
+    </tr>
+    <tr>
+      <td>SKU-23</td>
+      <td>Home &amp; Living</td>
+      <td>Summit Trade</td>
+      <td>113</td>
+      <td>154</td>
+      <td>-41</td>
+      <td>8.1</td>
+      <td>Review</td>
+    </tr>
+    <tr>
+      <td>SKU-24</td>
+      <td>Home &amp; Living</td>
+      <td>Harbour Logistics</td>
+      <td>90</td>
+      <td>79</td>
+      <td>11</td>
+      <td>5.6</td>
+      <td>Above threshold</td>
+    </tr>
+    <tr>
+      <td>SKU-43</td>
+      <td>Apparel</td>
+      <td>Summit Trade</td>
+      <td>65</td>
+      <td>53</td>
+      <td>12</td>
+      <td>9.3</td>
+      <td>Above threshold</td>
+    </tr>
+    <tr>
+      <td>SKU-34</td>
+      <td>Office Supplies</td>
+      <td>Harbour Logistics</td>
+      <td>107</td>
+      <td>91</td>
+      <td>16</td>
+      <td>9.7</td>
+      <td>Above threshold</td>
+    </tr>
+    <tr>
+      <td>SKU-32</td>
+      <td>Office Supplies</td>
+      <td>Pacific Goods</td>
+      <td>86</td>
+      <td>68</td>
+      <td>18</td>
+      <td>6.1</td>
+      <td>Above threshold</td>
+    </tr>
+    <tr>
+      <td>SKU-21</td>
+      <td>Home &amp; Living</td>
+      <td>Atlas Supply</td>
+      <td>93</td>
+      <td>72</td>
+      <td>21</td>
+      <td>18.6</td>
+      <td>Above threshold</td>
+    </tr>
+    <tr>
+      <td>SKU-42</td>
+      <td>Apparel</td>
+      <td>Pacific Goods</td>
+      <td>103</td>
+      <td>65</td>
+      <td>38</td>
+      <td>7.4</td>
+      <td>Above threshold</td>
+    </tr>
+    <tr>
+      <td>SKU-11</td>
+      <td>Electronics</td>
+      <td>Atlas Supply</td>
+      <td>106</td>
+      <td>57</td>
+      <td>49</td>
+      <td>11.8</td>
+      <td>Above threshold</td>
+    </tr>
+    <tr>
+      <td>SKU-33</td>
+      <td>Office Supplies</td>
+      <td>Summit Trade</td>
+      <td>113</td>
+      <td>62</td>
+      <td>51</td>
+      <td>8.1</td>
+      <td>Above threshold</td>
+    </tr>
+    <tr>
+      <td>SKU-12</td>
+      <td>Electronics</td>
+      <td>Pacific Goods</td>
+      <td>180</td>
+      <td>128</td>
+      <td>52</td>
+      <td>12.9</td>
+      <td>Above threshold</td>
+    </tr>
+    <tr>
+      <td>SKU-41</td>
+      <td>Apparel</td>
+      <td>Atlas Supply</td>
+      <td>154</td>
+      <td>98</td>
+      <td>56</td>
+      <td>8.6</td>
+      <td>Above threshold</td>
+    </tr>
+    <tr>
+      <td>SKU-31</td>
+      <td>Office Supplies</td>
+      <td>Atlas Supply</td>
+      <td>242</td>
+      <td>163</td>
+      <td>79</td>
+      <td>18.6</td>
+      <td>Above threshold</td>
+    </tr>
+    <tr>
+      <td>SKU-44</td>
+      <td>Apparel</td>
+      <td>Harbour Logistics</td>
+      <td>224</td>
+      <td>135</td>
+      <td>89</td>
+      <td>20.4</td>
+      <td>Above threshold</td>
+    </tr>
+  </tbody>
+</table></section>
+    <section><h2>Data quality and reproducibility</h2><p>CSV → Pandas validation → SQLite SQL → HTML report. Exact duplicates are removed; invalid records and conflicting IDs are excluded. This report covers all accepted rows, not dashboard filters.</p><table class="dataframe data">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Dataset</th>
+      <th>Raw rows</th>
+      <th>Exact duplicates</th>
+      <th>Quarantined</th>
+      <th>Accepted</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>orders</td>
+      <td>360</td>
+      <td>0</td>
+      <td>0</td>
+      <td>360</td>
+    </tr>
+    <tr>
+      <td>inventory</td>
+      <td>16</td>
+      <td>0</td>
+      <td>0</td>
+      <td>16</td>
+    </tr>
+  </tbody>
+</table><p class="muted">The dataset was generated for an illustrative scenario. No commercial performance, costs, or causal effects are inferred.</p></section>
+    <footer>Portfolio case study · Rebuild with <code>python analytics.py</code></footer></main></body></html>

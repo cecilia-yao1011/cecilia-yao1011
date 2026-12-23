@@ -18,6 +18,12 @@ Based in Melbourne, Australia. I'm interested in applying data analytics, optimi
 | Business analysis | Excel |
 | Interests | Supply chain analytics, optimisation, AI applications |
 
+## Featured project — AU Trade Radar
+
+[Launch the Australian import market intelligence app](https://cecilia-yao1011.github.io/cecilia-yao1011/projects/au-trade-radar/) · [Source code and methodology](projects/au-trade-radar/README.md)
+
+Real public trade data, emerging search signals, forecast backtesting and landed-cost scenarios for electronics, AI-related hardware and clean-energy products.
+
 ## Portfolio roadmap
 
 The dashboard and its SQL and real-world retail analytics reports are available below; other projects are planned. Reproducible code and documented results will be added as each project is developed.

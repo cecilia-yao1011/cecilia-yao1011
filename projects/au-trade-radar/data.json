@@ -1,0 +1,1591 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-23T16:19:53+00:00",
+  "catalog": [
+    {
+      "id": "compute",
+      "hs": "847150",
+      "sitc": "752",
+      "name": "Processing units / servers",
+      "zh": "服务器与计算设备",
+      "group": "AI hardware",
+      "keywords": [
+        "server",
+        "gpu",
+        "graphics card",
+        "ai chip",
+        "data centre",
+        "data center",
+        "nvidia"
+      ],
+      "audience": [
+        "Data centres and cloud providers",
+        "Enterprise IT teams",
+        "AI developers and system integrators"
+      ],
+      "risks": [
+        "AI-specific demand cannot be isolated from this HS code",
+        "Check power, cooling, warranty and local support"
+      ]
+    },
+    {
+      "id": "laptop",
+      "hs": "847130",
+      "sitc": "752",
+      "name": "Portable computers",
+      "zh": "笔记本电脑",
+      "group": "Electronics",
+      "keywords": [
+        "laptop",
+        "macbook",
+        "notebook computer",
+        "chromebook"
+      ],
+      "audience": [
+        "Students and educators",
+        "Hybrid workers",
+        "SME IT buyers"
+      ],
+      "risks": [
+        "Model obsolescence and price erosion",
+        "Check warranty, chargers and repair support"
+      ]
+    },
+    {
+      "id": "phone",
+      "hs": "851713",
+      "sitc": "764",
+      "name": "Smartphones",
+      "zh": "智能手机",
+      "group": "Electronics",
+      "keywords": [
+        "smartphone",
+        "iphone",
+        "galaxy phone",
+        "pixel phone"
+      ],
+      "audience": [
+        "General consumers",
+        "Mobile professionals",
+        "Retailers and carriers"
+      ],
+      "risks": [
+        "Release-cycle volatility",
+        "Check network compatibility and warranty"
+      ]
+    },
+    {
+      "id": "battery",
+      "hs": "850760",
+      "sitc": "778",
+      "name": "Lithium-ion accumulators",
+      "zh": "锂离子蓄电池",
+      "group": "Clean energy",
+      "keywords": [
+        "lithium battery",
+        "lithium-ion",
+        "home battery",
+        "battery storage",
+        "power station"
+      ],
+      "audience": [
+        "Home energy installers",
+        "Solar and storage retailers",
+        "Industrial equipment integrators"
+      ],
+      "risks": [
+        "Dangerous goods freight and testing",
+        "Includes non-solar and industrial batteries"
+      ]
+    },
+    {
+      "id": "solar",
+      "hs": "854143",
+      "sitc": "776",
+      "name": "Photovoltaic modules / panels",
+      "zh": "太阳能光伏组件",
+      "group": "Clean energy",
+      "keywords": [
+        "solar panel",
+        "solar panels",
+        "photovoltaic"
+      ],
+      "audience": [
+        "Residential solar installers",
+        "Commercial energy project buyers",
+        "Energy wholesalers"
+      ],
+      "risks": [
+        "Panel quality, certifications and warranty",
+        "Broad semiconductor category forecast is not PV-specific"
+      ]
+    },
+    {
+      "id": "power",
+      "hs": "850440",
+      "sitc": "771",
+      "name": "Static converters / power electronics",
+      "zh": "电源转换器与逆变设备",
+      "group": "Clean energy",
+      "keywords": [
+        "inverter",
+        "solar inverter",
+        "power adapter",
+        "power converter"
+      ],
+      "audience": [
+        "Solar installers",
+        "Industrial electronics buyers",
+        "IT and telecom infrastructure operators"
+      ],
+      "risks": [
+        "Code includes non-solar converters",
+        "Check compatibility, compliance and installation needs"
+      ]
+    },
+    {
+      "id": "network",
+      "hs": "851762",
+      "sitc": "764",
+      "name": "Networking / data transmission devices",
+      "zh": "网络及数据传输设备",
+      "group": "AI hardware",
+      "keywords": [
+        "wifi router",
+        "wi-fi router",
+        "network switch",
+        "mesh wifi",
+        "starlink"
+      ],
+      "audience": [
+        "Enterprise IT and MSPs",
+        "Data centre operators",
+        "Home networking customers"
+      ],
+      "risks": [
+        "Technology refresh and security updates",
+        "Includes many non-AI devices"
+      ]
+    },
+    {
+      "id": "otherbattery",
+      "hs": "850780",
+      "sitc": "778",
+      "name": "Other electric accumulators",
+      "zh": "其他电蓄电池",
+      "group": "Clean energy",
+      "keywords": [
+        "rechargeable battery",
+        "sodium ion battery",
+        "sodium-ion battery"
+      ],
+      "audience": [
+        "Specialist battery distributors",
+        "Equipment manufacturers",
+        "Industrial maintenance teams"
+      ],
+      "risks": [
+        "Mixed battery chemistries; verify exact classification",
+        "Transport handling and safety documentation"
+      ]
+    }
+  ],
+  "abs": {
+    "checked_at": "2026-12-23T16:19:54+00:00",
+    "url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/oct-2026/5368013b.xlsx",
+    "period": "2026-10",
+    "groups": {
+      "752": {
+        "description": "752 Automatic data processing machines and units thereof, magnetic or optical readers, machines for transcribing data onto data media in coded form and machines for processing such data, nes",
+        "series_id": "A1828928F",
+        "history": [
+          {
+            "month": "2021-11",
+            "value": 1189.0
+          },
+          {
+            "month": "2021-12",
+            "value": 1213.0
+          },
+          {
+            "month": "2022-01",
+            "value": 1027.0
+          },
+          {
+            "month": "2022-02",
+            "value": 772.0
+          },
+          {
+            "month": "2022-03",
+            "value": 1071.0
+          },
+          {
+            "month": "2022-04",
+            "value": 1061.0
+          },
+          {
+            "month": "2022-05",
+            "value": 949.0
+          },
+          {
+            "month": "2022-06",
+            "value": 1110.0
+          },
+          {
+            "month": "2022-07",
+            "value": 1095.0
+          },
+          {
+            "month": "2022-08",
+            "value": 1051.0
+          },
+          {
+            "month": "2022-09",
+            "value": 961.0
+          },
+          {
+            "month": "2022-10",
+            "value": 1212.0
+          },
+          {
+            "month": "2022-11",
+            "value": 1041.0
+          },
+          {
+            "month": "2022-12",
+            "value": 1014.0
+          },
+          {
+            "month": "2023-01",
+            "value": 892.0
+          },
+          {
+            "month": "2023-02",
+            "value": 702.0
+          },
+          {
+            "month": "2023-03",
+            "value": 856.0
+          },
+          {
+            "month": "2023-04",
+            "value": 833.0
+          },
+          {
+            "month": "2023-05",
+            "value": 874.0
+          },
+          {
+            "month": "2023-06",
+            "value": 936.0
+          },
+          {
+            "month": "2023-07",
+            "value": 928.0
+          },
+          {
+            "month": "2023-08",
+            "value": 813.0
+          },
+          {
+            "month": "2023-09",
+            "value": 952.0
+          },
+          {
+            "month": "2023-10",
+            "value": 1008.0
+          },
+          {
+            "month": "2023-11",
+            "value": 897.0
+          },
+          {
+            "month": "2023-12",
+            "value": 768.0
+          },
+          {
+            "month": "2024-01",
+            "value": 853.0
+          },
+          {
+            "month": "2024-02",
+            "value": 692.0
+          },
+          {
+            "month": "2024-03",
+            "value": 1083.0
+          },
+          {
+            "month": "2024-04",
+            "value": 1007.0
+          },
+          {
+            "month": "2024-05",
+            "value": 1173.0
+          },
+          {
+            "month": "2024-06",
+            "value": 1299.0
+          },
+          {
+            "month": "2024-07",
+            "value": 1044.0
+          },
+          {
+            "month": "2024-08",
+            "value": 951.0
+          },
+          {
+            "month": "2024-09",
+            "value": 846.0
+          },
+          {
+            "month": "2024-10",
+            "value": 1299.0
+          },
+          {
+            "month": "2024-11",
+            "value": 1378.0
+          },
+          {
+            "month": "2024-12",
+            "value": 1021.0
+          },
+          {
+            "month": "2025-01",
+            "value": 1011.0
+          },
+          {
+            "month": "2025-02",
+            "value": 739.0
+          },
+          {
+            "month": "2025-03",
+            "value": 962.0
+          },
+          {
+            "month": "2025-04",
+            "value": 1379.0
+          },
+          {
+            "month": "2025-05",
+            "value": 1357.0
+          },
+          {
+            "month": "2025-06",
+            "value": 1713.0
+          },
+          {
+            "month": "2025-07",
+            "value": 1401.0
+          },
+          {
+            "month": "2025-08",
+            "value": 1669.0
+          },
+          {
+            "month": "2025-09",
+            "value": 1995.0
+          },
+          {
+            "month": "2025-10",
+            "value": 1479.0
+          },
+          {
+            "month": "2025-11",
+            "value": 1481.0
+          },
+          {
+            "month": "2025-12",
+            "value": 1365.0
+          },
+          {
+            "month": "2026-01",
+            "value": 1968.0
+          },
+          {
+            "month": "2026-02",
+            "value": 969.0
+          },
+          {
+            "month": "2026-03",
+            "value": 3876.0
+          },
+          {
+            "month": "2026-04",
+            "value": 2286.0
+          },
+          {
+            "month": "2026-05",
+            "value": 1820.0
+          },
+          {
+            "month": "2026-06",
+            "value": 1693.0
+          },
+          {
+            "month": "2026-07",
+            "value": 2236.0
+          },
+          {
+            "month": "2026-08",
+            "value": 4195.0
+          },
+          {
+            "month": "2026-09",
+            "value": 4428.0
+          },
+          {
+            "month": "2026-10",
+            "value": 3342.0
+          }
+        ],
+        "forecast": {
+          "model": "Trailing 3-month mean",
+          "wape_pct": 34.5,
+          "backtest_months": 12,
+          "baseline_wape_pct": 45.8,
+          "points": [
+            {
+              "month": "2026-11",
+              "value": 3988.33,
+              "low": 2268.33,
+              "high": 5708.33
+            },
+            {
+              "month": "2026-12",
+              "value": 3988.33,
+              "low": 2268.33,
+              "high": 5708.33
+            },
+            {
+              "month": "2027-01",
+              "value": 3988.33,
+              "low": 2268.33,
+              "high": 5708.33
+            }
+          ]
+        }
+      },
+      "764": {
+        "description": "764 Telecommunications equipment, nes and parts, nes and accessories of apparatus falling within division 76",
+        "series_id": "A1828933X",
+        "history": [
+          {
+            "month": "2021-11",
+            "value": 1794.0
+          },
+          {
+            "month": "2021-12",
+            "value": 1631.0
+          },
+          {
+            "month": "2022-01",
+            "value": 1124.0
+          },
+          {
+            "month": "2022-02",
+            "value": 1091.0
+          },
+          {
+            "month": "2022-03",
+            "value": 1292.0
+          },
+          {
+            "month": "2022-04",
+            "value": 1187.0
+          },
+          {
+            "month": "2022-05",
+            "value": 1338.0
+          },
+          {
+            "month": "2022-06",
+            "value": 1247.0
+          },
+          {
+            "month": "2022-07",
+            "value": 1178.0
+          },
+          {
+            "month": "2022-08",
+            "value": 1352.0
+          },
+          {
+            "month": "2022-09",
+            "value": 1858.0
+          },
+          {
+            "month": "2022-10",
+            "value": 2034.0
+          },
+          {
+            "month": "2022-11",
+            "value": 1695.0
+          },
+          {
+            "month": "2022-12",
+            "value": 1466.0
+          },
+          {
+            "month": "2023-01",
+            "value": 1862.0
+          },
+          {
+            "month": "2023-02",
+            "value": 1215.0
+          },
+          {
+            "month": "2023-03",
+            "value": 1387.0
+          },
+          {
+            "month": "2023-04",
+            "value": 1134.0
+          },
+          {
+            "month": "2023-05",
+            "value": 1278.0
+          },
+          {
+            "month": "2023-06",
+            "value": 1202.0
+          },
+          {
+            "month": "2023-07",
+            "value": 1281.0
+          },
+          {
+            "month": "2023-08",
+            "value": 1252.0
+          },
+          {
+            "month": "2023-09",
+            "value": 1836.0
+          },
+          {
+            "month": "2023-10",
+            "value": 1832.0
+          },
+          {
+            "month": "2023-11",
+            "value": 1904.0
+          },
+          {
+            "month": "2023-12",
+            "value": 1225.0
+          },
+          {
+            "month": "2024-01",
+            "value": 1453.0
+          },
+          {
+            "month": "2024-02",
+            "value": 1245.0
+          },
+          {
+            "month": "2024-03",
+            "value": 1258.0
+          },
+          {
+            "month": "2024-04",
+            "value": 1360.0
+          },
+          {
+            "month": "2024-05",
+            "value": 1360.0
+          },
+          {
+            "month": "2024-06",
+            "value": 1188.0
+          },
+          {
+            "month": "2024-07",
+            "value": 1422.0
+          },
+          {
+            "month": "2024-08",
+            "value": 1097.0
+          },
+          {
+            "month": "2024-09",
+            "value": 1796.0
+          },
+          {
+            "month": "2024-10",
+            "value": 1815.0
+          },
+          {
+            "month": "2024-11",
+            "value": 1821.0
+          },
+          {
+            "month": "2024-12",
+            "value": 1260.0
+          },
+          {
+            "month": "2025-01",
+            "value": 1476.0
+          },
+          {
+            "month": "2025-02",
+            "value": 1225.0
+          },
+          {
+            "month": "2025-03",
+            "value": 1301.0
+          },
+          {
+            "month": "2025-04",
+            "value": 1411.0
+          },
+          {
+            "month": "2025-05",
+            "value": 1290.0
+          },
+          {
+            "month": "2025-06",
+            "value": 1391.0
+          },
+          {
+            "month": "2025-07",
+            "value": 1376.0
+          },
+          {
+            "month": "2025-08",
+            "value": 1132.0
+          },
+          {
+            "month": "2025-09",
+            "value": 1958.0
+          },
+          {
+            "month": "2025-10",
+            "value": 2197.0
+          },
+          {
+            "month": "2025-11",
+            "value": 2161.0
+          },
+          {
+            "month": "2025-12",
+            "value": 1776.0
+          },
+          {
+            "month": "2026-01",
+            "value": 1372.0
+          },
+          {
+            "month": "2026-02",
+            "value": 1494.0
+          },
+          {
+            "month": "2026-03",
+            "value": 1541.0
+          },
+          {
+            "month": "2026-04",
+            "value": 1286.0
+          },
+          {
+            "month": "2026-05",
+            "value": 1602.0
+          },
+          {
+            "month": "2026-06",
+            "value": 1522.0
+          },
+          {
+            "month": "2026-07",
+            "value": 1604.0
+          },
+          {
+            "month": "2026-08",
+            "value": 1575.0
+          },
+          {
+            "month": "2026-09",
+            "value": 2437.0
+          },
+          {
+            "month": "2026-10",
+            "value": 2445.0
+          }
+        ],
+        "forecast": {
+          "model": "Seasonal naive",
+          "wape_pct": 16.5,
+          "backtest_months": 12,
+          "baseline_wape_pct": 16.5,
+          "points": [
+            {
+              "month": "2026-11",
+              "value": 2161.0,
+              "low": 1718.0,
+              "high": 2604.0
+            },
+            {
+              "month": "2026-12",
+              "value": 1776.0,
+              "low": 1333.0,
+              "high": 2219.0
+            },
+            {
+              "month": "2027-01",
+              "value": 1372.0,
+              "low": 929.0,
+              "high": 1815.0
+            }
+          ]
+        }
+      },
+      "771": {
+        "description": "771 Electric power machinery (excl. rotating electric plant of group 716) and parts thereof",
+        "series_id": "A1828934A",
+        "history": [
+          {
+            "month": "2021-11",
+            "value": 148.0
+          },
+          {
+            "month": "2021-12",
+            "value": 169.0
+          },
+          {
+            "month": "2022-01",
+            "value": 161.0
+          },
+          {
+            "month": "2022-02",
+            "value": 157.0
+          },
+          {
+            "month": "2022-03",
+            "value": 178.0
+          },
+          {
+            "month": "2022-04",
+            "value": 168.0
+          },
+          {
+            "month": "2022-05",
+            "value": 200.0
+          },
+          {
+            "month": "2022-06",
+            "value": 195.0
+          },
+          {
+            "month": "2022-07",
+            "value": 180.0
+          },
+          {
+            "month": "2022-08",
+            "value": 228.0
+          },
+          {
+            "month": "2022-09",
+            "value": 193.0
+          },
+          {
+            "month": "2022-10",
+            "value": 205.0
+          },
+          {
+            "month": "2022-11",
+            "value": 205.0
+          },
+          {
+            "month": "2022-12",
+            "value": 186.0
+          },
+          {
+            "month": "2023-01",
+            "value": 225.0
+          },
+          {
+            "month": "2023-02",
+            "value": 168.0
+          },
+          {
+            "month": "2023-03",
+            "value": 213.0
+          },
+          {
+            "month": "2023-04",
+            "value": 199.0
+          },
+          {
+            "month": "2023-05",
+            "value": 209.0
+          },
+          {
+            "month": "2023-06",
+            "value": 194.0
+          },
+          {
+            "month": "2023-07",
+            "value": 191.0
+          },
+          {
+            "month": "2023-08",
+            "value": 264.0
+          },
+          {
+            "month": "2023-09",
+            "value": 221.0
+          },
+          {
+            "month": "2023-10",
+            "value": 238.0
+          },
+          {
+            "month": "2023-11",
+            "value": 255.0
+          },
+          {
+            "month": "2023-12",
+            "value": 233.0
+          },
+          {
+            "month": "2024-01",
+            "value": 256.0
+          },
+          {
+            "month": "2024-02",
+            "value": 303.0
+          },
+          {
+            "month": "2024-03",
+            "value": 309.0
+          },
+          {
+            "month": "2024-04",
+            "value": 254.0
+          },
+          {
+            "month": "2024-05",
+            "value": 254.0
+          },
+          {
+            "month": "2024-06",
+            "value": 174.0
+          },
+          {
+            "month": "2024-07",
+            "value": 217.0
+          },
+          {
+            "month": "2024-08",
+            "value": 246.0
+          },
+          {
+            "month": "2024-09",
+            "value": 272.0
+          },
+          {
+            "month": "2024-10",
+            "value": 252.0
+          },
+          {
+            "month": "2024-11",
+            "value": 257.0
+          },
+          {
+            "month": "2024-12",
+            "value": 243.0
+          },
+          {
+            "month": "2025-01",
+            "value": 349.0
+          },
+          {
+            "month": "2025-02",
+            "value": 263.0
+          },
+          {
+            "month": "2025-03",
+            "value": 279.0
+          },
+          {
+            "month": "2025-04",
+            "value": 297.0
+          },
+          {
+            "month": "2025-05",
+            "value": 272.0
+          },
+          {
+            "month": "2025-06",
+            "value": 284.0
+          },
+          {
+            "month": "2025-07",
+            "value": 304.0
+          },
+          {
+            "month": "2025-08",
+            "value": 318.0
+          },
+          {
+            "month": "2025-09",
+            "value": 311.0
+          },
+          {
+            "month": "2025-10",
+            "value": 410.0
+          },
+          {
+            "month": "2025-11",
+            "value": 340.0
+          },
+          {
+            "month": "2025-12",
+            "value": 337.0
+          },
+          {
+            "month": "2026-01",
+            "value": 333.0
+          },
+          {
+            "month": "2026-02",
+            "value": 305.0
+          },
+          {
+            "month": "2026-03",
+            "value": 363.0
+          },
+          {
+            "month": "2026-04",
+            "value": 311.0
+          },
+          {
+            "month": "2026-05",
+            "value": 340.0
+          },
+          {
+            "month": "2026-06",
+            "value": 423.0
+          },
+          {
+            "month": "2026-07",
+            "value": 397.0
+          },
+          {
+            "month": "2026-08",
+            "value": 462.0
+          },
+          {
+            "month": "2026-09",
+            "value": 305.0
+          },
+          {
+            "month": "2026-10",
+            "value": 302.0
+          }
+        ],
+        "forecast": {
+          "model": "Trailing 3-month mean",
+          "wape_pct": 13.4,
+          "backtest_months": 12,
+          "baseline_wape_pct": 21.1,
+          "points": [
+            {
+              "month": "2026-11",
+              "value": 356.33,
+              "low": 271.33,
+              "high": 441.33
+            },
+            {
+              "month": "2026-12",
+              "value": 356.33,
+              "low": 271.33,
+              "high": 441.33
+            },
+            {
+              "month": "2027-01",
+              "value": 356.33,
+              "low": 271.33,
+              "high": 441.33
+            }
+          ]
+        }
+      },
+      "776": {
+        "description": "776 Thermionic, cold or photo cathode valves & tubes; diodes, transistors & similar semiconductor devices; photosensitive semiconductors; light emitting diodes; mounted piezoelectric crystals; electronic integrated circuits & microassembles; parts",
+        "series_id": "A1828939L",
+        "history": [
+          {
+            "month": "2021-11",
+            "value": 311.0
+          },
+          {
+            "month": "2021-12",
+            "value": 346.0
+          },
+          {
+            "month": "2022-01",
+            "value": 251.0
+          },
+          {
+            "month": "2022-02",
+            "value": 246.0
+          },
+          {
+            "month": "2022-03",
+            "value": 254.0
+          },
+          {
+            "month": "2022-04",
+            "value": 213.0
+          },
+          {
+            "month": "2022-05",
+            "value": 223.0
+          },
+          {
+            "month": "2022-06",
+            "value": 326.0
+          },
+          {
+            "month": "2022-07",
+            "value": 300.0
+          },
+          {
+            "month": "2022-08",
+            "value": 312.0
+          },
+          {
+            "month": "2022-09",
+            "value": 303.0
+          },
+          {
+            "month": "2022-10",
+            "value": 263.0
+          },
+          {
+            "month": "2022-11",
+            "value": 210.0
+          },
+          {
+            "month": "2022-12",
+            "value": 162.0
+          },
+          {
+            "month": "2023-01",
+            "value": 157.0
+          },
+          {
+            "month": "2023-02",
+            "value": 188.0
+          },
+          {
+            "month": "2023-03",
+            "value": 272.0
+          },
+          {
+            "month": "2023-04",
+            "value": 252.0
+          },
+          {
+            "month": "2023-05",
+            "value": 301.0
+          },
+          {
+            "month": "2023-06",
+            "value": 281.0
+          },
+          {
+            "month": "2023-07",
+            "value": 237.0
+          },
+          {
+            "month": "2023-08",
+            "value": 258.0
+          },
+          {
+            "month": "2023-09",
+            "value": 278.0
+          },
+          {
+            "month": "2023-10",
+            "value": 252.0
+          },
+          {
+            "month": "2023-11",
+            "value": 250.0
+          },
+          {
+            "month": "2023-12",
+            "value": 173.0
+          },
+          {
+            "month": "2024-01",
+            "value": 154.0
+          },
+          {
+            "month": "2024-02",
+            "value": 148.0
+          },
+          {
+            "month": "2024-03",
+            "value": 153.0
+          },
+          {
+            "month": "2024-04",
+            "value": 167.0
+          },
+          {
+            "month": "2024-05",
+            "value": 172.0
+          },
+          {
+            "month": "2024-06",
+            "value": 135.0
+          },
+          {
+            "month": "2024-07",
+            "value": 169.0
+          },
+          {
+            "month": "2024-08",
+            "value": 230.0
+          },
+          {
+            "month": "2024-09",
+            "value": 181.0
+          },
+          {
+            "month": "2024-10",
+            "value": 156.0
+          },
+          {
+            "month": "2024-11",
+            "value": 174.0
+          },
+          {
+            "month": "2024-12",
+            "value": 175.0
+          },
+          {
+            "month": "2025-01",
+            "value": 106.0
+          },
+          {
+            "month": "2025-02",
+            "value": 128.0
+          },
+          {
+            "month": "2025-03",
+            "value": 194.0
+          },
+          {
+            "month": "2025-04",
+            "value": 170.0
+          },
+          {
+            "month": "2025-05",
+            "value": 176.0
+          },
+          {
+            "month": "2025-06",
+            "value": 168.0
+          },
+          {
+            "month": "2025-07",
+            "value": 134.0
+          },
+          {
+            "month": "2025-08",
+            "value": 132.0
+          },
+          {
+            "month": "2025-09",
+            "value": 169.0
+          },
+          {
+            "month": "2025-10",
+            "value": 180.0
+          },
+          {
+            "month": "2025-11",
+            "value": 137.0
+          },
+          {
+            "month": "2025-12",
+            "value": 187.0
+          },
+          {
+            "month": "2026-01",
+            "value": 121.0
+          },
+          {
+            "month": "2026-02",
+            "value": 119.0
+          },
+          {
+            "month": "2026-03",
+            "value": 178.0
+          },
+          {
+            "month": "2026-04",
+            "value": 197.0
+          },
+          {
+            "month": "2026-05",
+            "value": 158.0
+          },
+          {
+            "month": "2026-06",
+            "value": 214.0
+          },
+          {
+            "month": "2026-07",
+            "value": 187.0
+          },
+          {
+            "month": "2026-08",
+            "value": 170.0
+          },
+          {
+            "month": "2026-09",
+            "value": 166.0
+          },
+          {
+            "month": "2026-10",
+            "value": 175.0
+          }
+        ],
+        "forecast": {
+          "model": "Seasonal naive",
+          "wape_pct": 13.9,
+          "backtest_months": 12,
+          "baseline_wape_pct": 13.9,
+          "points": [
+            {
+              "month": "2026-11",
+              "value": 137.0,
+              "low": 99.0,
+              "high": 175.0
+            },
+            {
+              "month": "2026-12",
+              "value": 187.0,
+              "low": 149.0,
+              "high": 225.0
+            },
+            {
+              "month": "2027-01",
+              "value": 121.0,
+              "low": 83.0,
+              "high": 159.0
+            }
+          ]
+        }
+      },
+      "778": {
+        "description": "778 Electrical machinery and apparatus, nes",
+        "series_id": "A1828940W",
+        "history": [
+          {
+            "month": "2021-11",
+            "value": 455.0
+          },
+          {
+            "month": "2021-12",
+            "value": 461.0
+          },
+          {
+            "month": "2022-01",
+            "value": 387.0
+          },
+          {
+            "month": "2022-02",
+            "value": 415.0
+          },
+          {
+            "month": "2022-03",
+            "value": 480.0
+          },
+          {
+            "month": "2022-04",
+            "value": 404.0
+          },
+          {
+            "month": "2022-05",
+            "value": 502.0
+          },
+          {
+            "month": "2022-06",
+            "value": 497.0
+          },
+          {
+            "month": "2022-07",
+            "value": 493.0
+          },
+          {
+            "month": "2022-08",
+            "value": 596.0
+          },
+          {
+            "month": "2022-09",
+            "value": 569.0
+          },
+          {
+            "month": "2022-10",
+            "value": 622.0
+          },
+          {
+            "month": "2022-11",
+            "value": 592.0
+          },
+          {
+            "month": "2022-12",
+            "value": 490.0
+          },
+          {
+            "month": "2023-01",
+            "value": 510.0
+          },
+          {
+            "month": "2023-02",
+            "value": 459.0
+          },
+          {
+            "month": "2023-03",
+            "value": 494.0
+          },
+          {
+            "month": "2023-04",
+            "value": 454.0
+          },
+          {
+            "month": "2023-05",
+            "value": 540.0
+          },
+          {
+            "month": "2023-06",
+            "value": 503.0
+          },
+          {
+            "month": "2023-07",
+            "value": 479.0
+          },
+          {
+            "month": "2023-08",
+            "value": 495.0
+          },
+          {
+            "month": "2023-09",
+            "value": 520.0
+          },
+          {
+            "month": "2023-10",
+            "value": 575.0
+          },
+          {
+            "month": "2023-11",
+            "value": 726.0
+          },
+          {
+            "month": "2023-12",
+            "value": 1022.0
+          },
+          {
+            "month": "2024-01",
+            "value": 547.0
+          },
+          {
+            "month": "2024-02",
+            "value": 644.0
+          },
+          {
+            "month": "2024-03",
+            "value": 599.0
+          },
+          {
+            "month": "2024-04",
+            "value": 649.0
+          },
+          {
+            "month": "2024-05",
+            "value": 828.0
+          },
+          {
+            "month": "2024-06",
+            "value": 814.0
+          },
+          {
+            "month": "2024-07",
+            "value": 792.0
+          },
+          {
+            "month": "2024-08",
+            "value": 858.0
+          },
+          {
+            "month": "2024-09",
+            "value": 1118.0
+          },
+          {
+            "month": "2024-10",
+            "value": 1335.0
+          },
+          {
+            "month": "2024-11",
+            "value": 1158.0
+          },
+          {
+            "month": "2024-12",
+            "value": 613.0
+          },
+          {
+            "month": "2025-01",
+            "value": 885.0
+          },
+          {
+            "month": "2025-02",
+            "value": 978.0
+          },
+          {
+            "month": "2025-03",
+            "value": 715.0
+          },
+          {
+            "month": "2025-04",
+            "value": 683.0
+          },
+          {
+            "month": "2025-05",
+            "value": 842.0
+          },
+          {
+            "month": "2025-06",
+            "value": 843.0
+          },
+          {
+            "month": "2025-07",
+            "value": 1014.0
+          },
+          {
+            "month": "2025-08",
+            "value": 1054.0
+          },
+          {
+            "month": "2025-09",
+            "value": 1256.0
+          },
+          {
+            "month": "2025-10",
+            "value": 1601.0
+          },
+          {
+            "month": "2025-11",
+            "value": 1548.0
+          },
+          {
+            "month": "2025-12",
+            "value": 1204.0
+          },
+          {
+            "month": "2026-01",
+            "value": 1125.0
+          },
+          {
+            "month": "2026-02",
+            "value": 1045.0
+          },
+          {
+            "month": "2026-03",
+            "value": 1311.0
+          },
+          {
+            "month": "2026-04",
+            "value": 1039.0
+          },
+          {
+            "month": "2026-05",
+            "value": 976.0
+          },
+          {
+            "month": "2026-06",
+            "value": 1171.0
+          },
+          {
+            "month": "2026-07",
+            "value": 958.0
+          },
+          {
+            "month": "2026-08",
+            "value": 810.0
+          },
+          {
+            "month": "2026-09",
+            "value": 914.0
+          },
+          {
+            "month": "2026-10",
+            "value": 1285.0
+          }
+        ],
+        "forecast": {
+          "model": "Trailing 3-month mean",
+          "wape_pct": 17.9,
+          "backtest_months": 12,
+          "baseline_wape_pct": 27.3,
+          "points": [
+            {
+              "month": "2026-11",
+              "value": 1003.0,
+              "low": 738.67,
+              "high": 1267.33
+            },
+            {
+              "month": "2026-12",
+              "value": 1003.0,
+              "low": 738.67,
+              "high": 1267.33
+            },
+            {
+              "month": "2027-01",
+              "value": 1003.0,
+              "low": 738.67,
+              "high": 1267.33
+            }
+          ]
+        }
+      }
+    }
+  },
+  "un": {
+    "period": "202610",
+    "checked_at": "2026-12-23T16:20:12+00:00",
+    "values": {
+      "847130": 475929177.28,
+      "847150": 1679997369.26,
+      "850440": 160369168.66,
+      "850760": 559408238.71,
+      "850780": 975664.03,
+      "851713": 820437854.57,
+      "851762": 534586035.03,
+      "854143": 79190125.35
+    },
+    "previous_period": "202609",
+    "previous": {
+      "847130": 367766717.59,
+      "847150": 2313723537.06,
+      "850440": 171777748.79,
+      "850760": 377274632.69,
+      "850780": 1379476.63,
+      "851713": 651943733.29,
+      "851762": 702480186.01,
+      "854143": 69433064.98
+    }
+  },
+  "trends": {
+    "checked_at": "2026-12-23T16:19:53+00:00",
+    "total_feed_items": 10,
+    "matches": []
+  },
+  "errors": {}
+}

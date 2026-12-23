@@ -1,0 +1,17 @@
+sku,category,supplier,on_hand,avg_daily_demand,lead_time_days,safety_stock,reorder_point
+SKU-11,Electronics,Atlas Supply,106,9,5,12,57
+SKU-12,Electronics,Pacific Goods,180,14,7,30,128
+SKU-13,Electronics,Summit Trade,72,18,7,11,137
+SKU-14,Electronics,Harbour Logistics,39,9,10,18,108
+SKU-21,Home & Living,Atlas Supply,93,5,9,27,72
+SKU-22,Home & Living,Pacific Goods,113,15,9,23,158
+SKU-23,Home & Living,Summit Trade,113,14,9,28,154
+SKU-24,Home & Living,Harbour Logistics,90,16,4,15,79
+SKU-31,Office Supplies,Atlas Supply,242,13,10,33,163
+SKU-32,Office Supplies,Pacific Goods,86,14,3,26,68
+SKU-33,Office Supplies,Summit Trade,113,14,3,20,62
+SKU-34,Office Supplies,Harbour Logistics,107,11,6,25,91
+SKU-41,Apparel,Atlas Supply,154,18,5,8,98
+SKU-42,Apparel,Pacific Goods,103,14,4,9,65
+SKU-43,Apparel,Summit Trade,65,7,3,32,53
+SKU-44,Apparel,Harbour Logistics,224,11,10,25,135

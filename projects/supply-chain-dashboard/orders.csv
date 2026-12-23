@@ -1,0 +1,361 @@
+order_id,date,category,supplier,region,ordered_qty,fulfilled_qty,promised_days,actual_days
+ORD-0090,2026-01-01,Apparel,Harbour Logistics,NSW,5,5,3,2
+ORD-0153,2026-01-01,Home & Living,Pacific Goods,NSW,4,4,5,5
+ORD-0343,2026-01-01,Home & Living,Atlas Supply,QLD,14,14,2,3
+ORD-0027,2026-01-02,Home & Living,Atlas Supply,QLD,7,7,2,2
+ORD-0352,2026-01-02,Apparel,Pacific Goods,QLD,10,10,2,2
+ORD-0098,2026-01-03,Home & Living,Atlas Supply,QLD,5,5,2,2
+ORD-0191,2026-01-04,Electronics,Harbour Logistics,NSW,5,5,3,3
+ORD-0004,2026-01-05,Apparel,Pacific Goods,VIC,9,9,6,6
+ORD-0299,2026-01-05,Office Supplies,Atlas Supply,VIC,18,18,3,3
+ORD-0108,2026-01-06,Apparel,Summit Trade,WA,12,12,5,7
+ORD-0147,2026-01-06,Electronics,Atlas Supply,WA,13,13,8,10
+ORD-0262,2026-01-07,Electronics,Atlas Supply,WA,3,3,7,6
+ORD-0064,2026-01-08,Apparel,Summit Trade,WA,9,9,8,10
+ORD-0046,2026-01-09,Office Supplies,Atlas Supply,NSW,9,9,3,3
+ORD-0227,2026-01-09,Electronics,Atlas Supply,VIC,2,2,3,2
+ORD-0012,2026-01-10,Apparel,Summit Trade,NSW,8,8,3,4
+ORD-0344,2026-01-10,Electronics,Harbour Logistics,WA,9,9,7,7
+ORD-0166,2026-01-11,Apparel,Harbour Logistics,QLD,12,11,2,1
+ORD-0179,2026-01-13,Apparel,Atlas Supply,WA,12,12,4,6
+ORD-0167,2026-01-14,Home & Living,Atlas Supply,QLD,15,15,6,7
+ORD-0336,2026-01-14,Electronics,Pacific Goods,NSW,10,10,5,3
+ORD-0031,2026-01-16,Electronics,Harbour Logistics,QLD,16,16,3,6
+ORD-0128,2026-01-16,Apparel,Harbour Logistics,QLD,3,3,2,2
+ORD-0220,2026-01-16,Electronics,Summit Trade,WA,14,14,4,7
+ORD-0304,2026-01-16,Electronics,Summit Trade,NSW,20,20,4,5
+ORD-0039,2026-01-17,Electronics,Summit Trade,WA,9,0,7,8
+ORD-0044,2026-01-17,Electronics,Harbour Logistics,QLD,4,4,3,2
+ORD-0112,2026-01-17,Office Supplies,Atlas Supply,VIC,12,12,4,7
+ORD-0159,2026-01-17,Office Supplies,Atlas Supply,VIC,14,14,2,4
+ORD-0180,2026-01-17,Office Supplies,Harbour Logistics,VIC,3,0,4,4
+ORD-0016,2026-01-18,Home & Living,Summit Trade,QLD,5,5,5,4
+ORD-0105,2026-01-18,Home & Living,Summit Trade,VIC,3,3,6,6
+ORD-0175,2026-01-18,Apparel,Summit Trade,VIC,12,12,5,6
+ORD-0026,2026-01-19,Apparel,Pacific Goods,WA,10,10,7,7
+ORD-0070,2026-01-20,Home & Living,Atlas Supply,WA,17,17,4,4
+ORD-0121,2026-01-21,Electronics,Summit Trade,WA,10,10,5,8
+ORD-0202,2026-01-21,Office Supplies,Harbour Logistics,NSW,8,8,2,2
+ORD-0146,2026-01-22,Office Supplies,Summit Trade,QLD,9,9,6,10
+ORD-0322,2026-01-22,Office Supplies,Pacific Goods,NSW,2,1,3,3
+ORD-0127,2026-01-23,Office Supplies,Atlas Supply,NSW,20,20,2,5
+ORD-0134,2026-01-23,Office Supplies,Atlas Supply,QLD,8,8,6,5
+ORD-0260,2026-01-23,Electronics,Pacific Goods,QLD,13,13,5,8
+ORD-0006,2026-01-24,Home & Living,Harbour Logistics,NSW,9,9,4,3
+ORD-0066,2026-01-24,Home & Living,Atlas Supply,WA,20,20,7,8
+ORD-0082,2026-01-24,Home & Living,Harbour Logistics,NSW,11,11,6,5
+ORD-0136,2026-01-24,Home & Living,Summit Trade,QLD,10,10,6,7
+ORD-0005,2026-01-25,Office Supplies,Harbour Logistics,NSW,9,9,5,10
+ORD-0030,2026-01-25,Home & Living,Harbour Logistics,QLD,3,3,5,6
+ORD-0301,2026-01-25,Office Supplies,Atlas Supply,NSW,3,3,3,6
+ORD-0324,2026-01-25,Home & Living,Pacific Goods,NSW,7,7,4,4
+ORD-0065,2026-01-26,Office Supplies,Summit Trade,NSW,8,7,3,5
+ORD-0230,2026-01-26,Electronics,Harbour Logistics,VIC,16,16,3,5
+ORD-0240,2026-01-26,Office Supplies,Summit Trade,VIC,12,12,2,5
+ORD-0256,2026-01-26,Apparel,Pacific Goods,WA,2,2,4,5
+ORD-0272,2026-01-26,Electronics,Atlas Supply,WA,9,9,5,4
+ORD-0259,2026-01-27,Apparel,Summit Trade,NSW,5,5,6,7
+ORD-0081,2026-01-29,Electronics,Pacific Goods,NSW,11,11,2,2
+ORD-0280,2026-01-29,Apparel,Atlas Supply,NSW,9,9,3,2
+ORD-0287,2026-01-29,Electronics,Harbour Logistics,WA,19,19,4,7
+ORD-0312,2026-01-29,Home & Living,Harbour Logistics,WA,18,18,8,11
+ORD-0109,2026-01-30,Home & Living,Summit Trade,WA,6,6,6,7
+ORD-0169,2026-01-31,Electronics,Pacific Goods,VIC,13,13,2,2
+ORD-0069,2026-02-01,Electronics,Harbour Logistics,NSW,6,6,5,5
+ORD-0161,2026-02-01,Apparel,Atlas Supply,NSW,4,4,4,4
+ORD-0119,2026-02-02,Home & Living,Summit Trade,NSW,13,13,2,8
+ORD-0307,2026-02-02,Electronics,Pacific Goods,VIC,12,12,5,6
+ORD-0318,2026-02-02,Electronics,Pacific Goods,VIC,8,8,6,6
+ORD-0100,2026-02-03,Electronics,Harbour Logistics,VIC,2,2,6,9
+ORD-0151,2026-02-03,Office Supplies,Harbour Logistics,WA,1,1,4,4
+ORD-0221,2026-02-03,Apparel,Summit Trade,WA,16,16,7,8
+ORD-0010,2026-02-04,Home & Living,Harbour Logistics,WA,10,10,7,7
+ORD-0107,2026-02-04,Office Supplies,Pacific Goods,VIC,1,1,5,5
+ORD-0201,2026-02-04,Office Supplies,Harbour Logistics,WA,10,10,8,9
+ORD-0218,2026-02-04,Home & Living,Atlas Supply,WA,7,7,6,6
+ORD-0199,2026-02-05,Home & Living,Pacific Goods,VIC,13,13,3,2
+ORD-0244,2026-02-06,Office Supplies,Harbour Logistics,QLD,19,19,3,6
+ORD-0298,2026-02-06,Apparel,Summit Trade,VIC,6,6,4,3
+ORD-0096,2026-02-07,Apparel,Summit Trade,NSW,12,12,2,5
+ORD-0177,2026-02-07,Home & Living,Atlas Supply,NSW,11,8,5,4
+ORD-0294,2026-02-07,Office Supplies,Pacific Goods,NSW,14,14,5,5
+ORD-0348,2026-02-07,Apparel,Summit Trade,VIC,7,7,3,4
+ORD-0249,2026-02-09,Electronics,Harbour Logistics,QLD,14,14,5,4
+ORD-0197,2026-02-11,Apparel,Atlas Supply,QLD,7,7,5,8
+ORD-0331,2026-02-11,Home & Living,Summit Trade,VIC,1,0,2,2
+ORD-0139,2026-02-12,Electronics,Atlas Supply,WA,19,19,8,7
+ORD-0142,2026-02-12,Apparel,Summit Trade,NSW,11,11,6,10
+ORD-0196,2026-02-13,Apparel,Atlas Supply,VIC,17,17,3,3
+ORD-0176,2026-02-14,Home & Living,Pacific Goods,WA,10,10,5,5
+ORD-0231,2026-02-14,Home & Living,Summit Trade,WA,7,7,6,7
+ORD-0248,2026-02-14,Apparel,Summit Trade,NSW,6,6,2,4
+ORD-0311,2026-02-14,Office Supplies,Pacific Goods,WA,17,17,6,11
+ORD-0094,2026-02-15,Office Supplies,Atlas Supply,WA,13,13,6,9
+ORD-0337,2026-02-16,Home & Living,Harbour Logistics,QLD,20,20,5,6
+ORD-0203,2026-02-17,Home & Living,Summit Trade,QLD,19,19,4,8
+ORD-0300,2026-02-17,Home & Living,Harbour Logistics,QLD,9,9,5,8
+ORD-0058,2026-02-18,Office Supplies,Pacific Goods,VIC,2,2,4,5
+ORD-0282,2026-02-18,Electronics,Harbour Logistics,VIC,18,18,3,5
+ORD-0339,2026-02-18,Office Supplies,Summit Trade,VIC,10,10,5,8
+ORD-0354,2026-02-18,Apparel,Harbour Logistics,WA,7,7,8,10
+ORD-0029,2026-02-20,Office Supplies,Pacific Goods,WA,19,19,8,10
+ORD-0033,2026-02-20,Apparel,Pacific Goods,WA,3,3,7,7
+ORD-0045,2026-02-20,Apparel,Atlas Supply,QLD,18,18,6,6
+ORD-0052,2026-02-20,Home & Living,Summit Trade,VIC,19,19,6,10
+ORD-0115,2026-02-20,Home & Living,Harbour Logistics,VIC,16,16,4,4
+ORD-0168,2026-02-20,Electronics,Atlas Supply,NSW,19,19,5,5
+ORD-0193,2026-02-20,Apparel,Atlas Supply,NSW,16,16,2,3
+ORD-0174,2026-02-21,Office Supplies,Harbour Logistics,NSW,2,2,3,4
+ORD-0278,2026-02-21,Office Supplies,Harbour Logistics,WA,8,8,8,8
+ORD-0283,2026-02-21,Office Supplies,Harbour Logistics,QLD,13,13,3,1
+ORD-0158,2026-02-22,Apparel,Harbour Logistics,WA,17,17,4,4
+ORD-0160,2026-02-22,Apparel,Harbour Logistics,QLD,14,14,3,5
+ORD-0093,2026-02-23,Apparel,Harbour Logistics,NSW,14,14,3,4
+ORD-0157,2026-02-23,Apparel,Pacific Goods,NSW,8,8,3,3
+ORD-0195,2026-02-23,Office Supplies,Summit Trade,VIC,9,6,4,4
+ORD-0355,2026-02-24,Apparel,Atlas Supply,NSW,3,3,2,2
+ORD-0286,2026-02-25,Office Supplies,Summit Trade,VIC,9,9,4,5
+ORD-0028,2026-02-26,Electronics,Summit Trade,WA,19,19,5,5
+ORD-0051,2026-02-27,Home & Living,Pacific Goods,VIC,16,16,5,5
+ORD-0110,2026-02-27,Office Supplies,Harbour Logistics,NSW,15,15,2,2
+ORD-0050,2026-02-28,Home & Living,Harbour Logistics,VIC,15,15,2,4
+ORD-0054,2026-02-28,Office Supplies,Pacific Goods,WA,20,20,6,9
+ORD-0144,2026-02-28,Electronics,Harbour Logistics,NSW,2,2,6,6
+ORD-0173,2026-03-01,Apparel,Harbour Logistics,VIC,10,10,4,5
+ORD-0171,2026-03-02,Electronics,Summit Trade,WA,16,9,4,5
+ORD-0213,2026-03-04,Home & Living,Harbour Logistics,QLD,13,13,5,7
+ORD-0071,2026-03-05,Apparel,Pacific Goods,NSW,8,8,2,3
+ORD-0188,2026-03-05,Apparel,Summit Trade,VIC,17,17,5,6
+ORD-0321,2026-03-05,Electronics,Atlas Supply,QLD,11,11,3,3
+ORD-0251,2026-03-06,Electronics,Summit Trade,QLD,17,17,2,6
+ORD-0325,2026-03-06,Apparel,Summit Trade,QLD,14,13,3,7
+ORD-0024,2026-03-08,Office Supplies,Summit Trade,WA,3,3,7,8
+ORD-0075,2026-03-08,Electronics,Atlas Supply,VIC,11,11,2,7
+ORD-0009,2026-03-09,Electronics,Summit Trade,WA,3,3,5,5
+ORD-0206,2026-03-09,Electronics,Harbour Logistics,VIC,4,4,6,6
+ORD-0118,2026-03-10,Office Supplies,Harbour Logistics,WA,8,8,7,7
+ORD-0313,2026-03-10,Office Supplies,Summit Trade,VIC,2,2,4,8
+ORD-0205,2026-03-11,Apparel,Pacific Goods,QLD,10,10,4,6
+ORD-0274,2026-03-11,Office Supplies,Pacific Goods,VIC,1,1,3,5
+ORD-0086,2026-03-12,Home & Living,Summit Trade,WA,4,4,7,8
+ORD-0097,2026-03-12,Office Supplies,Harbour Logistics,NSW,18,18,3,4
+ORD-0263,2026-03-12,Office Supplies,Summit Trade,NSW,8,1,4,6
+ORD-0023,2026-03-13,Electronics,Harbour Logistics,VIC,13,0,4,4
+ORD-0185,2026-03-13,Office Supplies,Summit Trade,NSW,3,3,6,7
+ORD-0357,2026-03-13,Home & Living,Harbour Logistics,WA,7,7,8,13
+ORD-0284,2026-03-14,Apparel,Pacific Goods,QLD,4,4,4,5
+ORD-0190,2026-03-15,Home & Living,Harbour Logistics,VIC,20,20,6,8
+ORD-0323,2026-03-17,Office Supplies,Pacific Goods,QLD,1,1,4,4
+ORD-0076,2026-03-18,Electronics,Pacific Goods,WA,9,9,8,8
+ORD-0131,2026-03-18,Apparel,Atlas Supply,WA,4,4,8,13
+ORD-0164,2026-03-18,Office Supplies,Harbour Logistics,QLD,7,7,4,3
+ORD-0172,2026-03-19,Apparel,Harbour Logistics,WA,13,13,8,8
+ORD-0063,2026-03-20,Electronics,Pacific Goods,VIC,7,7,2,1
+ORD-0232,2026-03-20,Office Supplies,Summit Trade,VIC,6,6,3,3
+ORD-0309,2026-03-20,Electronics,Summit Trade,QLD,1,1,5,6
+ORD-0245,2026-03-21,Office Supplies,Pacific Goods,VIC,16,16,3,1
+ORD-0332,2026-03-21,Electronics,Pacific Goods,VIC,3,3,4,3
+ORD-0334,2026-03-21,Office Supplies,Atlas Supply,QLD,5,5,4,4
+ORD-0015,2026-03-22,Electronics,Atlas Supply,WA,19,19,8,8
+ORD-0104,2026-03-22,Home & Living,Atlas Supply,WA,10,10,7,10
+ORD-0152,2026-03-22,Apparel,Harbour Logistics,NSW,20,20,5,5
+ORD-0036,2026-03-23,Apparel,Pacific Goods,VIC,11,11,4,3
+ORD-0037,2026-03-23,Apparel,Atlas Supply,QLD,20,20,5,6
+ORD-0014,2026-03-24,Home & Living,Harbour Logistics,NSW,3,3,4,4
+ORD-0055,2026-03-25,Home & Living,Harbour Logistics,NSW,17,17,6,5
+ORD-0295,2026-03-25,Electronics,Summit Trade,QLD,11,11,6,6
+ORD-0329,2026-03-25,Home & Living,Summit Trade,NSW,4,3,3,5
+ORD-0089,2026-03-26,Apparel,Summit Trade,VIC,5,5,3,5
+ORD-0184,2026-03-27,Electronics,Summit Trade,QLD,9,8,4,7
+ORD-0239,2026-03-27,Electronics,Harbour Logistics,WA,1,1,4,7
+ORD-0212,2026-03-28,Office Supplies,Summit Trade,NSW,17,17,5,4
+ORD-0267,2026-03-28,Home & Living,Harbour Logistics,QLD,7,7,5,3
+ORD-0137,2026-03-29,Office Supplies,Atlas Supply,QLD,12,12,6,8
+ORD-0333,2026-03-29,Office Supplies,Atlas Supply,NSW,4,4,4,3
+ORD-0021,2026-03-31,Apparel,Harbour Logistics,NSW,12,12,3,3
+ORD-0340,2026-03-31,Electronics,Harbour Logistics,VIC,7,7,4,4
+ORD-0346,2026-03-31,Home & Living,Atlas Supply,NSW,11,11,4,4
+ORD-0124,2026-04-01,Electronics,Atlas Supply,WA,16,16,8,8
+ORD-0182,2026-04-01,Home & Living,Summit Trade,NSW,13,13,3,4
+ORD-0270,2026-04-01,Office Supplies,Pacific Goods,NSW,6,6,4,2
+ORD-0091,2026-04-02,Apparel,Pacific Goods,QLD,6,6,2,2
+ORD-0099,2026-04-02,Electronics,Harbour Logistics,QLD,15,15,3,3
+ORD-0257,2026-04-02,Home & Living,Atlas Supply,WA,4,4,5,5
+ORD-0102,2026-04-03,Apparel,Atlas Supply,QLD,12,12,3,2
+ORD-0198,2026-04-03,Apparel,Harbour Logistics,VIC,8,8,2,2
+ORD-0285,2026-04-03,Electronics,Atlas Supply,NSW,17,17,5,5
+ORD-0001,2026-04-04,Office Supplies,Atlas Supply,WA,6,6,7,7
+ORD-0008,2026-04-04,Home & Living,Atlas Supply,NSW,9,9,6,9
+ORD-0053,2026-04-04,Home & Living,Harbour Logistics,VIC,13,13,6,5
+ORD-0162,2026-04-05,Apparel,Harbour Logistics,NSW,2,2,3,5
+ORD-0293,2026-04-05,Apparel,Summit Trade,WA,10,10,7,8
+ORD-0133,2026-04-07,Electronics,Pacific Goods,VIC,13,13,3,3
+ORD-0351,2026-04-07,Electronics,Atlas Supply,WA,14,14,7,8
+ORD-0178,2026-04-08,Apparel,Pacific Goods,WA,15,15,8,8
+ORD-0360,2026-04-08,Electronics,Pacific Goods,QLD,19,19,5,5
+ORD-0072,2026-04-09,Apparel,Pacific Goods,VIC,1,1,4,7
+ORD-0204,2026-04-09,Apparel,Harbour Logistics,WA,3,3,6,6
+ORD-0236,2026-04-09,Home & Living,Summit Trade,NSW,1,1,6,7
+ORD-0271,2026-04-09,Apparel,Summit Trade,NSW,16,16,6,6
+ORD-0223,2026-04-10,Apparel,Harbour Logistics,WA,17,17,5,5
+ORD-0310,2026-04-10,Office Supplies,Summit Trade,WA,15,15,5,11
+ORD-0326,2026-04-11,Office Supplies,Pacific Goods,WA,13,13,5,6
+ORD-0338,2026-04-12,Office Supplies,Summit Trade,VIC,8,8,5,6
+ORD-0122,2026-04-13,Apparel,Pacific Goods,NSW,6,6,2,5
+ORD-0316,2026-04-13,Apparel,Atlas Supply,QLD,6,6,2,2
+ORD-0207,2026-04-14,Office Supplies,Atlas Supply,NSW,7,7,3,1
+ORD-0216,2026-04-14,Electronics,Harbour Logistics,QLD,19,19,4,3
+ORD-0235,2026-04-14,Home & Living,Summit Trade,VIC,12,12,6,7
+ORD-0328,2026-04-14,Electronics,Summit Trade,QLD,17,17,5,8
+ORD-0327,2026-04-15,Electronics,Atlas Supply,VIC,2,2,4,5
+ORD-0043,2026-04-17,Home & Living,Atlas Supply,NSW,11,11,3,5
+ORD-0187,2026-04-18,Home & Living,Atlas Supply,VIC,8,8,3,5
+ORD-0353,2026-04-18,Apparel,Pacific Goods,NSW,16,7,6,9
+ORD-0163,2026-04-20,Office Supplies,Summit Trade,NSW,18,18,3,4
+ORD-0113,2026-04-21,Home & Living,Pacific Goods,QLD,5,5,5,7
+ORD-0080,2026-04-22,Home & Living,Pacific Goods,QLD,9,7,5,3
+ORD-0224,2026-04-22,Office Supplies,Atlas Supply,VIC,1,1,5,8
+ORD-0303,2026-04-22,Electronics,Pacific Goods,VIC,5,5,4,3
+ORD-0317,2026-04-22,Office Supplies,Pacific Goods,WA,15,15,8,6
+ORD-0289,2026-04-23,Apparel,Atlas Supply,NSW,13,13,5,5
+ORD-0194,2026-04-24,Apparel,Pacific Goods,WA,16,16,4,5
+ORD-0252,2026-04-24,Office Supplies,Harbour Logistics,VIC,2,2,3,1
+ORD-0308,2026-04-24,Apparel,Harbour Logistics,VIC,5,5,3,4
+ORD-0011,2026-04-25,Electronics,Harbour Logistics,VIC,3,3,2,3
+ORD-0013,2026-04-25,Home & Living,Harbour Logistics,NSW,15,10,5,7
+ORD-0073,2026-04-25,Office Supplies,Harbour Logistics,VIC,19,19,6,8
+ORD-0114,2026-04-25,Electronics,Harbour Logistics,WA,19,19,6,7
+ORD-0210,2026-04-26,Apparel,Summit Trade,NSW,7,7,2,3
+ORD-0103,2026-04-27,Home & Living,Summit Trade,VIC,17,17,4,8
+ORD-0349,2026-04-27,Home & Living,Pacific Goods,QLD,10,1,4,2
+ORD-0062,2026-04-28,Apparel,Atlas Supply,NSW,15,15,6,6
+ORD-0247,2026-04-28,Home & Living,Harbour Logistics,NSW,6,6,2,4
+ORD-0297,2026-04-28,Apparel,Harbour Logistics,VIC,8,6,4,4
+ORD-0079,2026-04-29,Apparel,Atlas Supply,VIC,8,8,5,4
+ORD-0135,2026-04-29,Electronics,Atlas Supply,NSW,17,5,3,2
+ORD-0268,2026-04-29,Home & Living,Harbour Logistics,NSW,2,2,6,7
+ORD-0264,2026-04-30,Electronics,Atlas Supply,NSW,17,17,3,6
+ORD-0341,2026-04-30,Apparel,Summit Trade,NSW,14,14,6,8
+ORD-0056,2026-05-01,Electronics,Atlas Supply,NSW,12,12,6,5
+ORD-0129,2026-05-01,Electronics,Atlas Supply,WA,17,17,8,11
+ORD-0233,2026-05-01,Home & Living,Summit Trade,QLD,19,19,3,4
+ORD-0234,2026-05-01,Electronics,Summit Trade,VIC,12,12,3,4
+ORD-0279,2026-05-01,Home & Living,Summit Trade,NSW,2,2,6,7
+ORD-0291,2026-05-01,Electronics,Atlas Supply,WA,11,11,7,6
+ORD-0306,2026-05-01,Office Supplies,Atlas Supply,WA,7,7,5,5
+ORD-0275,2026-05-02,Office Supplies,Harbour Logistics,VIC,5,5,6,6
+ORD-0266,2026-05-03,Apparel,Harbour Logistics,NSW,18,18,5,4
+ORD-0358,2026-05-03,Apparel,Summit Trade,WA,4,4,6,6
+ORD-0040,2026-05-04,Apparel,Atlas Supply,WA,6,6,4,6
+ORD-0057,2026-05-06,Office Supplies,Atlas Supply,WA,8,8,6,8
+ORD-0049,2026-05-07,Office Supplies,Harbour Logistics,VIC,1,0,2,1
+ORD-0200,2026-05-08,Office Supplies,Pacific Goods,NSW,20,20,5,5
+ORD-0276,2026-05-08,Home & Living,Harbour Logistics,VIC,12,12,4,2
+ORD-0002,2026-05-10,Office Supplies,Pacific Goods,VIC,15,15,4,6
+ORD-0145,2026-05-10,Electronics,Summit Trade,NSW,3,3,2,2
+ORD-0290,2026-05-10,Apparel,Harbour Logistics,QLD,17,17,6,5
+ORD-0302,2026-05-11,Home & Living,Pacific Goods,NSW,5,5,5,4
+ORD-0330,2026-05-12,Office Supplies,Pacific Goods,QLD,6,6,3,3
+ORD-0017,2026-05-13,Apparel,Atlas Supply,NSW,9,9,4,5
+ORD-0060,2026-05-14,Electronics,Harbour Logistics,NSW,5,5,6,9
+ORD-0022,2026-05-15,Electronics,Atlas Supply,VIC,19,19,4,6
+ORD-0041,2026-05-15,Office Supplies,Atlas Supply,VIC,4,4,3,3
+ORD-0335,2026-05-15,Electronics,Pacific Goods,QLD,19,19,4,3
+ORD-0132,2026-05-16,Apparel,Pacific Goods,WA,16,16,5,3
+ORD-0315,2026-05-16,Office Supplies,Harbour Logistics,WA,4,4,6,5
+ORD-0106,2026-05-17,Electronics,Pacific Goods,QLD,13,13,3,3
+ORD-0120,2026-05-17,Office Supplies,Pacific Goods,NSW,11,11,6,6
+ORD-0048,2026-05-18,Electronics,Pacific Goods,NSW,7,7,5,4
+ORD-0088,2026-05-18,Office Supplies,Pacific Goods,NSW,17,17,4,6
+ORD-0189,2026-05-18,Office Supplies,Harbour Logistics,NSW,17,17,3,5
+ORD-0225,2026-05-18,Office Supplies,Summit Trade,NSW,8,8,3,6
+ORD-0140,2026-05-19,Home & Living,Pacific Goods,VIC,15,15,2,5
+ORD-0149,2026-05-19,Apparel,Harbour Logistics,NSW,11,11,2,2
+ORD-0019,2026-05-20,Home & Living,Harbour Logistics,WA,9,9,8,8
+ORD-0025,2026-05-20,Apparel,Atlas Supply,WA,9,9,4,3
+ORD-0123,2026-05-20,Home & Living,Harbour Logistics,WA,2,2,8,8
+ORD-0238,2026-05-20,Electronics,Summit Trade,QLD,15,15,5,6
+ORD-0242,2026-05-21,Apparel,Summit Trade,NSW,16,16,4,5
+ORD-0277,2026-05-21,Office Supplies,Harbour Logistics,WA,1,1,6,5
+ORD-0154,2026-05-22,Home & Living,Pacific Goods,NSW,7,7,3,1
+ORD-0228,2026-05-23,Office Supplies,Atlas Supply,NSW,14,14,5,4
+ORD-0042,2026-05-24,Electronics,Summit Trade,WA,3,3,4,5
+ORD-0155,2026-05-24,Home & Living,Harbour Logistics,WA,3,3,6,9
+ORD-0092,2026-05-25,Office Supplies,Summit Trade,QLD,10,10,3,7
+ORD-0032,2026-05-26,Apparel,Atlas Supply,VIC,15,15,3,3
+ORD-0101,2026-05-26,Office Supplies,Summit Trade,VIC,18,18,2,5
+ORD-0222,2026-05-26,Apparel,Pacific Goods,NSW,6,6,4,4
+ORD-0243,2026-05-26,Office Supplies,Atlas Supply,WA,7,7,6,7
+ORD-0170,2026-05-27,Office Supplies,Summit Trade,NSW,10,10,4,5
+ORD-0255,2026-05-27,Electronics,Atlas Supply,QLD,9,9,5,6
+ORD-0085,2026-05-28,Office Supplies,Pacific Goods,NSW,16,2,6,9
+ORD-0181,2026-05-28,Apparel,Atlas Supply,WA,5,5,7,8
+ORD-0229,2026-05-28,Office Supplies,Pacific Goods,NSW,11,11,2,4
+ORD-0087,2026-05-29,Office Supplies,Pacific Goods,QLD,2,2,2,4
+ORD-0156,2026-05-30,Office Supplies,Harbour Logistics,VIC,2,2,2,1
+ORD-0288,2026-05-30,Office Supplies,Pacific Goods,WA,20,20,5,4
+ORD-0269,2026-05-31,Apparel,Summit Trade,NSW,7,7,4,5
+ORD-0273,2026-05-31,Apparel,Summit Trade,WA,11,11,7,11
+ORD-0347,2026-05-31,Office Supplies,Summit Trade,VIC,8,8,3,3
+ORD-0192,2026-06-01,Home & Living,Atlas Supply,NSW,5,5,5,6
+ORD-0356,2026-06-01,Office Supplies,Atlas Supply,QLD,5,5,3,5
+ORD-0018,2026-06-02,Office Supplies,Summit Trade,NSW,5,0,6,7
+ORD-0281,2026-06-02,Apparel,Harbour Logistics,QLD,11,1,3,2
+ORD-0319,2026-06-02,Home & Living,Atlas Supply,QLD,2,2,5,5
+ORD-0047,2026-06-03,Home & Living,Pacific Goods,QLD,15,7,6,5
+ORD-0078,2026-06-03,Office Supplies,Harbour Logistics,NSW,12,8,5,5
+ORD-0117,2026-06-03,Apparel,Pacific Goods,WA,12,12,7,9
+ORD-0209,2026-06-03,Apparel,Pacific Goods,VIC,20,20,4,5
+ORD-0143,2026-06-05,Office Supplies,Atlas Supply,VIC,18,18,4,4
+ORD-0186,2026-06-05,Home & Living,Pacific Goods,VIC,8,2,6,4
+ORD-0208,2026-06-05,Apparel,Pacific Goods,QLD,11,11,2,7
+ORD-0215,2026-06-06,Office Supplies,Summit Trade,VIC,16,16,3,3
+ORD-0320,2026-06-06,Apparel,Atlas Supply,VIC,11,11,4,3
+ORD-0130,2026-06-07,Home & Living,Summit Trade,WA,19,19,8,9
+ORD-0211,2026-06-07,Home & Living,Pacific Goods,QLD,20,20,5,6
+ORD-0237,2026-06-07,Office Supplies,Atlas Supply,NSW,16,16,2,3
+ORD-0003,2026-06-08,Electronics,Summit Trade,NSW,3,3,5,8
+ORD-0084,2026-06-08,Apparel,Summit Trade,NSW,14,14,5,5
+ORD-0150,2026-06-08,Office Supplies,Pacific Goods,VIC,14,14,2,3
+ORD-0241,2026-06-08,Apparel,Harbour Logistics,QLD,12,12,5,10
+ORD-0350,2026-06-08,Apparel,Pacific Goods,VIC,19,19,2,1
+ORD-0141,2026-06-09,Home & Living,Harbour Logistics,QLD,16,16,2,1
+ORD-0296,2026-06-09,Electronics,Summit Trade,NSW,11,11,4,4
+ORD-0125,2026-06-10,Electronics,Atlas Supply,WA,12,12,7,7
+ORD-0261,2026-06-10,Office Supplies,Summit Trade,WA,14,14,4,5
+ORD-0359,2026-06-11,Office Supplies,Summit Trade,WA,2,2,7,11
+ORD-0246,2026-06-13,Office Supplies,Harbour Logistics,NSW,13,13,2,5
+ORD-0059,2026-06-14,Apparel,Pacific Goods,WA,6,6,7,7
+ORD-0077,2026-06-14,Apparel,Pacific Goods,VIC,10,10,4,4
+ORD-0126,2026-06-14,Electronics,Summit Trade,NSW,2,2,3,4
+ORD-0034,2026-06-15,Apparel,Atlas Supply,QLD,9,9,4,5
+ORD-0183,2026-06-15,Apparel,Pacific Goods,VIC,17,17,4,4
+ORD-0035,2026-06-16,Home & Living,Atlas Supply,NSW,2,2,2,1
+ORD-0074,2026-06-16,Apparel,Harbour Logistics,NSW,13,13,6,6
+ORD-0095,2026-06-16,Electronics,Atlas Supply,QLD,8,8,6,9
+ORD-0217,2026-06-16,Electronics,Summit Trade,WA,16,16,5,11
+ORD-0254,2026-06-16,Apparel,Atlas Supply,NSW,5,5,4,7
+ORD-0342,2026-06-16,Home & Living,Summit Trade,WA,4,4,5,6
+ORD-0061,2026-06-17,Electronics,Pacific Goods,NSW,7,7,6,5
+ORD-0219,2026-06-17,Electronics,Atlas Supply,NSW,14,14,2,2
+ORD-0138,2026-06-18,Apparel,Pacific Goods,VIC,11,11,6,7
+ORD-0292,2026-06-18,Electronics,Pacific Goods,NSW,20,20,4,4
+ORD-0345,2026-06-18,Electronics,Pacific Goods,QLD,9,9,3,3
+ORD-0007,2026-06-20,Apparel,Harbour Logistics,VIC,6,6,3,3
+ORD-0214,2026-06-20,Home & Living,Atlas Supply,VIC,8,8,5,5
+ORD-0250,2026-06-20,Apparel,Harbour Logistics,QLD,8,8,4,3
+ORD-0068,2026-06-22,Office Supplies,Summit Trade,WA,14,7,8,9
+ORD-0083,2026-06-22,Apparel,Pacific Goods,WA,13,13,5,7
+ORD-0258,2026-06-22,Apparel,Atlas Supply,WA,5,5,5,4
+ORD-0265,2026-06-24,Apparel,Pacific Goods,WA,12,12,8,9
+ORD-0116,2026-06-25,Apparel,Pacific Goods,VIC,2,2,2,2
+ORD-0165,2026-06-25,Electronics,Atlas Supply,QLD,13,13,3,8
+ORD-0305,2026-06-25,Electronics,Atlas Supply,VIC,18,18,4,3
+ORD-0111,2026-06-26,Electronics,Atlas Supply,NSW,19,8,2,1
+ORD-0253,2026-06-26,Apparel,Harbour Logistics,WA,17,17,4,6
+ORD-0226,2026-06-27,Home & Living,Atlas Supply,WA,12,12,6,6
+ORD-0020,2026-06-28,Office Supplies,Atlas Supply,VIC,9,9,5,6
+ORD-0148,2026-06-28,Apparel,Summit Trade,VIC,18,18,3,4
+ORD-0038,2026-06-29,Electronics,Pacific Goods,VIC,3,3,2,2
+ORD-0067,2026-06-29,Apparel,Summit Trade,WA,11,11,5,6
+ORD-0314,2026-06-29,Home & Living,Pacific Goods,QLD,15,15,6,8

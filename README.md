@@ -20,11 +20,11 @@ Based in Melbourne, Australia. I'm interested in applying data analytics, optimi
 
 ## Portfolio roadmap
 
-The dashboard prototype is available below; other projects are planned. Reproducible code and documented results will be added as each project is developed.
+The dashboard and its SQL and real-world retail analytics reports are available below; other projects are planned. Reproducible code and documented results will be added as each project is developed.
 
 | Project | Business question | Planned approach |
 | --- | --- | --- |
-| **[Supply Chain Performance Dashboard](projects/supply-chain-dashboard/)** (v0.1 prototype) | Where are delivery and inventory performance bottlenecks? | Data cleaning, KPI design, interactive visualisation |
+| **[Supply Chain Performance Dashboard](projects/supply-chain-dashboard/)** (v0.2 analytics) | Where are delivery and inventory performance bottlenecks? | Data cleaning, KPI design, interactive visualisation |
 | **Demand Forecasting** | How can historical sales inform future planning? | Exploratory analysis, baseline forecasting, model evaluation |
 | **Inventory Optimisation** | How can stock availability and inventory costs be balanced? | Safety stock, reorder policies, scenario analysis |
 | **AI Business Assistant** | How can AI support analysis of business documents and supply chain decisions? | Document retrieval, evidence-based answers, evaluation |

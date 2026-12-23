@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T16:19:53+00:00",
+  "generated_at": "2026-12-23T16:31:18+00:00",
   "catalog": [
     {
       "id": "compute",
@@ -26,52 +26,6 @@
       "risks": [
         "AI-specific demand cannot be isolated from this HS code",
         "Check power, cooling, warranty and local support"
-      ]
-    },
-    {
-      "id": "laptop",
-      "hs": "847130",
-      "sitc": "752",
-      "name": "Portable computers",
-      "zh": "笔记本电脑",
-      "group": "Electronics",
-      "keywords": [
-        "laptop",
-        "macbook",
-        "notebook computer",
-        "chromebook"
-      ],
-      "audience": [
-        "Students and educators",
-        "Hybrid workers",
-        "SME IT buyers"
-      ],
-      "risks": [
-        "Model obsolescence and price erosion",
-        "Check warranty, chargers and repair support"
-      ]
-    },
-    {
-      "id": "phone",
-      "hs": "851713",
-      "sitc": "764",
-      "name": "Smartphones",
-      "zh": "智能手机",
-      "group": "Electronics",
-      "keywords": [
-        "smartphone",
-        "iphone",
-        "galaxy phone",
-        "pixel phone"
-      ],
-      "audience": [
-        "General consumers",
-        "Mobile professionals",
-        "Retailers and carriers"
-      ],
-      "risks": [
-        "Release-cycle volatility",
-        "Check network compatibility and warranty"
       ]
     },
     {
@@ -144,30 +98,6 @@
       ]
     },
     {
-      "id": "network",
-      "hs": "851762",
-      "sitc": "764",
-      "name": "Networking / data transmission devices",
-      "zh": "网络及数据传输设备",
-      "group": "AI hardware",
-      "keywords": [
-        "wifi router",
-        "wi-fi router",
-        "network switch",
-        "mesh wifi",
-        "starlink"
-      ],
-      "audience": [
-        "Enterprise IT and MSPs",
-        "Data centre operators",
-        "Home networking customers"
-      ],
-      "risks": [
-        "Technology refresh and security updates",
-        "Includes many non-AI devices"
-      ]
-    },
-    {
       "id": "otherbattery",
       "hs": "850780",
       "sitc": "778",
@@ -188,10 +118,168 @@
         "Mixed battery chemistries; verify exact classification",
         "Transport handling and safety documentation"
       ]
+    },
+    {
+      "id": "processors",
+      "hs": "854231",
+      "sitc": "776",
+      "name": "Processors and controllers",
+      "zh": "处理器与控制芯片",
+      "group": "Components",
+      "keywords": [
+        "microcontroller",
+        "microcontrollers",
+        "semiconductor",
+        "processor",
+        "esp32",
+        "stm32",
+        "risc-v"
+      ],
+      "audience": [
+        "Embedded design engineers",
+        "Industrial equipment OEMs",
+        "AI and IoT device manufacturers"
+      ],
+      "risks": [
+        "HS includes all processor and controller ICs, not only AI accelerators",
+        "Verify part number, lifecycle, lead time and authorized distribution"
+      ]
+    },
+    {
+      "id": "memory",
+      "hs": "854232",
+      "sitc": "776",
+      "name": "Memory integrated circuits",
+      "zh": "存储芯片",
+      "group": "Components",
+      "keywords": [
+        "memory chip",
+        "dram",
+        "nand flash",
+        "memory semiconductor"
+      ],
+      "audience": [
+        "Computer and embedded OEMs",
+        "Data centre supply-chain buyers",
+        "Electronics manufacturers"
+      ],
+      "risks": [
+        "Check memory generation, density, temperature rating and contract pricing"
+      ]
+    },
+    {
+      "id": "ic",
+      "hs": "854239",
+      "sitc": "776",
+      "name": "Other integrated circuits",
+      "zh": "其他集成电路",
+      "group": "Components",
+      "keywords": [
+        "integrated circuit",
+        "analog chip",
+        "power management ic",
+        "pmic"
+      ],
+      "audience": [
+        "PCB assembly firms",
+        "Industrial electronics OEMs",
+        "Power electronics designers"
+      ],
+      "risks": [
+        "Mixed IC types and applications; check exact part and manufacturer"
+      ]
+    },
+    {
+      "id": "transistor",
+      "hs": "854129",
+      "sitc": "776",
+      "name": "Other transistors",
+      "zh": "功率及其他晶体管",
+      "group": "Components",
+      "keywords": [
+        "mosfet",
+        "igbt",
+        "power transistor",
+        "sic transistor"
+      ],
+      "audience": [
+        "Inverter designers",
+        "Power supply manufacturers",
+        "Industrial motor drive engineers"
+      ],
+      "risks": [
+        "Includes multiple transistor technologies; not SiC-only",
+        "Verify voltage rating, loss, thermal design and authenticity"
+      ]
+    },
+    {
+      "id": "pcb",
+      "hs": "853400",
+      "sitc": "772",
+      "name": "Printed circuits",
+      "zh": "印刷电路板 PCB",
+      "group": "Components",
+      "keywords": [
+        "printed circuit board",
+        "pcb board",
+        "pcb manufacturing"
+      ],
+      "audience": [
+        "Electronics OEMs",
+        "Contract electronics manufacturers",
+        "Prototyping engineers"
+      ],
+      "risks": [
+        "Bare printed circuits; assembled boards may classify separately",
+        "Check board layers, material specification and quality"
+      ]
+    },
+    {
+      "id": "capacitor",
+      "hs": "853224",
+      "sitc": "778",
+      "name": "Multilayer ceramic capacitors",
+      "zh": "多层陶瓷电容 MLCC",
+      "group": "Components",
+      "keywords": [
+        "mlcc",
+        "ceramic capacitor",
+        "multilayer capacitor"
+      ],
+      "audience": [
+        "PCB assembly plants",
+        "Automotive and industrial electronics buyers",
+        "Power circuit designers"
+      ],
+      "risks": [
+        "Confirm dielectric, voltage, capacitance under DC bias and package"
+      ]
+    },
+    {
+      "id": "connectors",
+      "hs": "853669",
+      "sitc": "772",
+      "name": "Plugs and sockets ≤1,000V",
+      "zh": "电子连接器及插座",
+      "group": "Components",
+      "keywords": [
+        "electrical connector",
+        "pcb connector",
+        "terminal connector"
+      ],
+      "audience": [
+        "Industrial automation integrators",
+        "Power equipment assemblers",
+        "Electronics repair and OEM teams"
+      ],
+      "risks": [
+        "Wide electrical connector category, not exclusively PCB connectors",
+        "Check ratings and environmental requirements"
+      ]
     }
   ],
   "abs": {
-    "checked_at": "2026-12-23T16:19:54+00:00",
+    "checked_at": "2026-12-23T16:29:54+00:00",
     "url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/oct-2026/5368013b.xlsx",
     "period": "2026-10",
     "groups": {
@@ -467,278 +555,6 @@
           ]
         }
       },
-      "764": {
-        "description": "764 Telecommunications equipment, nes and parts, nes and accessories of apparatus falling within division 76",
-        "series_id": "A1828933X",
-        "history": [
-          {
-            "month": "2021-11",
-            "value": 1794.0
-          },
-          {
-            "month": "2021-12",
-            "value": 1631.0
-          },
-          {
-            "month": "2022-01",
-            "value": 1124.0
-          },
-          {
-            "month": "2022-02",
-            "value": 1091.0
-          },
-          {
-            "month": "2022-03",
-            "value": 1292.0
-          },
-          {
-            "month": "2022-04",
-            "value": 1187.0
-          },
-          {
-            "month": "2022-05",
-            "value": 1338.0
-          },
-          {
-            "month": "2022-06",
-            "value": 1247.0
-          },
-          {
-            "month": "2022-07",
-            "value": 1178.0
-          },
-          {
-            "month": "2022-08",
-            "value": 1352.0
-          },
-          {
-            "month": "2022-09",
-            "value": 1858.0
-          },
-          {
-            "month": "2022-10",
-            "value": 2034.0
-          },
-          {
-            "month": "2022-11",
-            "value": 1695.0
-          },
-          {
-            "month": "2022-12",
-            "value": 1466.0
-          },
-          {
-            "month": "2023-01",
-            "value": 1862.0
-          },
-          {
-            "month": "2023-02",
-            "value": 1215.0
-          },
-          {
-            "month": "2023-03",
-            "value": 1387.0
-          },
-          {
-            "month": "2023-04",
-            "value": 1134.0
-          },
-          {
-            "month": "2023-05",
-            "value": 1278.0
-          },
-          {
-            "month": "2023-06",
-            "value": 1202.0
-          },
-          {
-            "month": "2023-07",
-            "value": 1281.0
-          },
-          {
-            "month": "2023-08",
-            "value": 1252.0
-          },
-          {
-            "month": "2023-09",
-            "value": 1836.0
-          },
-          {
-            "month": "2023-10",
-            "value": 1832.0
-          },
-          {
-            "month": "2023-11",
-            "value": 1904.0
-          },
-          {
-            "month": "2023-12",
-            "value": 1225.0
-          },
-          {
-            "month": "2024-01",
-            "value": 1453.0
-          },
-          {
-            "month": "2024-02",
-            "value": 1245.0
-          },
-          {
-            "month": "2024-03",
-            "value": 1258.0
-          },
-          {
-            "month": "2024-04",
-            "value": 1360.0
-          },
-          {
-            "month": "2024-05",
-            "value": 1360.0
-          },
-          {
-            "month": "2024-06",
-            "value": 1188.0
-          },
-          {
-            "month": "2024-07",
-            "value": 1422.0
-          },
-          {
-            "month": "2024-08",
-            "value": 1097.0
-          },
-          {
-            "month": "2024-09",
-            "value": 1796.0
-          },
-          {
-            "month": "2024-10",
-            "value": 1815.0
-          },
-          {
-            "month": "2024-11",
-            "value": 1821.0
-          },
-          {
-            "month": "2024-12",
-            "value": 1260.0
-          },
-          {
-            "month": "2025-01",
-            "value": 1476.0
-          },
-          {
-            "month": "2025-02",
-            "value": 1225.0
-          },
-          {
-            "month": "2025-03",
-            "value": 1301.0
-          },
-          {
-            "month": "2025-04",
-            "value": 1411.0
-          },
-          {
-            "month": "2025-05",
-            "value": 1290.0
-          },
-          {
-            "month": "2025-06",
-            "value": 1391.0
-          },
-          {
-            "month": "2025-07",
-            "value": 1376.0
-          },
-          {
-            "month": "2025-08",
-            "value": 1132.0
-          },
-          {
-            "month": "2025-09",
-            "value": 1958.0
-          },
-          {
-            "month": "2025-10",
-            "value": 2197.0
-          },
-          {
-            "month": "2025-11",
-            "value": 2161.0
-          },
-          {
-            "month": "2025-12",
-            "value": 1776.0
-          },
-          {
-            "month": "2026-01",
-            "value": 1372.0
-          },
-          {
-            "month": "2026-02",
-            "value": 1494.0
-          },
-          {
-            "month": "2026-03",
-            "value": 1541.0
-          },
-          {
-            "month": "2026-04",
-            "value": 1286.0
-          },
-          {
-            "month": "2026-05",
-            "value": 1602.0
-          },
-          {
-            "month": "2026-06",
-            "value": 1522.0
-          },
-          {
-            "month": "2026-07",
-            "value": 1604.0
-          },
-          {
-            "month": "2026-08",
-            "value": 1575.0
-          },
-          {
-            "month": "2026-09",
-            "value": 2437.0
-          },
-          {
-            "month": "2026-10",
-            "value": 2445.0
-          }
-        ],
-        "forecast": {
-          "model": "Seasonal naive",
-          "wape_pct": 16.5,
-          "backtest_months": 12,
-          "baseline_wape_pct": 16.5,
-          "points": [
-            {
-              "month": "2026-11",
-              "value": 2161.0,
-              "low": 1718.0,
-              "high": 2604.0
-            },
-            {
-              "month": "2026-12",
-              "value": 1776.0,
-              "low": 1333.0,
-              "high": 2219.0
-            },
-            {
-              "month": "2027-01",
-              "value": 1372.0,
-              "low": 929.0,
-              "high": 1815.0
-            }
-          ]
-        }
-      },
       "771": {
         "description": "771 Electric power machinery (excl. rotating electric plant of group 716) and parts thereof",
         "series_id": "A1828934A",
@@ -1007,6 +823,278 @@
               "value": 356.33,
               "low": 271.33,
               "high": 441.33
+            }
+          ]
+        }
+      },
+      "772": {
+        "description": "772 Electrical apparatus for switching, protecting or connecting electric circuits; electrical resistors (excl. heating); printed circuits; boards, panels etc with 2 or more app for switching, protecting or connecting; parts for 772.4, 772.5 & 772.6",
+        "series_id": "A1828935C",
+        "history": [
+          {
+            "month": "2021-11",
+            "value": 228.0
+          },
+          {
+            "month": "2021-12",
+            "value": 223.0
+          },
+          {
+            "month": "2022-01",
+            "value": 197.0
+          },
+          {
+            "month": "2022-02",
+            "value": 220.0
+          },
+          {
+            "month": "2022-03",
+            "value": 246.0
+          },
+          {
+            "month": "2022-04",
+            "value": 223.0
+          },
+          {
+            "month": "2022-05",
+            "value": 240.0
+          },
+          {
+            "month": "2022-06",
+            "value": 243.0
+          },
+          {
+            "month": "2022-07",
+            "value": 236.0
+          },
+          {
+            "month": "2022-08",
+            "value": 285.0
+          },
+          {
+            "month": "2022-09",
+            "value": 267.0
+          },
+          {
+            "month": "2022-10",
+            "value": 258.0
+          },
+          {
+            "month": "2022-11",
+            "value": 273.0
+          },
+          {
+            "month": "2022-12",
+            "value": 247.0
+          },
+          {
+            "month": "2023-01",
+            "value": 256.0
+          },
+          {
+            "month": "2023-02",
+            "value": 218.0
+          },
+          {
+            "month": "2023-03",
+            "value": 271.0
+          },
+          {
+            "month": "2023-04",
+            "value": 230.0
+          },
+          {
+            "month": "2023-05",
+            "value": 294.0
+          },
+          {
+            "month": "2023-06",
+            "value": 276.0
+          },
+          {
+            "month": "2023-07",
+            "value": 297.0
+          },
+          {
+            "month": "2023-08",
+            "value": 312.0
+          },
+          {
+            "month": "2023-09",
+            "value": 280.0
+          },
+          {
+            "month": "2023-10",
+            "value": 295.0
+          },
+          {
+            "month": "2023-11",
+            "value": 284.0
+          },
+          {
+            "month": "2023-12",
+            "value": 280.0
+          },
+          {
+            "month": "2024-01",
+            "value": 326.0
+          },
+          {
+            "month": "2024-02",
+            "value": 306.0
+          },
+          {
+            "month": "2024-03",
+            "value": 300.0
+          },
+          {
+            "month": "2024-04",
+            "value": 282.0
+          },
+          {
+            "month": "2024-05",
+            "value": 332.0
+          },
+          {
+            "month": "2024-06",
+            "value": 315.0
+          },
+          {
+            "month": "2024-07",
+            "value": 323.0
+          },
+          {
+            "month": "2024-08",
+            "value": 316.0
+          },
+          {
+            "month": "2024-09",
+            "value": 304.0
+          },
+          {
+            "month": "2024-10",
+            "value": 312.0
+          },
+          {
+            "month": "2024-11",
+            "value": 341.0
+          },
+          {
+            "month": "2024-12",
+            "value": 319.0
+          },
+          {
+            "month": "2025-01",
+            "value": 319.0
+          },
+          {
+            "month": "2025-02",
+            "value": 327.0
+          },
+          {
+            "month": "2025-03",
+            "value": 331.0
+          },
+          {
+            "month": "2025-04",
+            "value": 321.0
+          },
+          {
+            "month": "2025-05",
+            "value": 350.0
+          },
+          {
+            "month": "2025-06",
+            "value": 323.0
+          },
+          {
+            "month": "2025-07",
+            "value": 378.0
+          },
+          {
+            "month": "2025-08",
+            "value": 361.0
+          },
+          {
+            "month": "2025-09",
+            "value": 364.0
+          },
+          {
+            "month": "2025-10",
+            "value": 399.0
+          },
+          {
+            "month": "2025-11",
+            "value": 349.0
+          },
+          {
+            "month": "2025-12",
+            "value": 351.0
+          },
+          {
+            "month": "2026-01",
+            "value": 402.0
+          },
+          {
+            "month": "2026-02",
+            "value": 373.0
+          },
+          {
+            "month": "2026-03",
+            "value": 358.0
+          },
+          {
+            "month": "2026-04",
+            "value": 380.0
+          },
+          {
+            "month": "2026-05",
+            "value": 401.0
+          },
+          {
+            "month": "2026-06",
+            "value": 410.0
+          },
+          {
+            "month": "2026-07",
+            "value": 408.0
+          },
+          {
+            "month": "2026-08",
+            "value": 490.0
+          },
+          {
+            "month": "2026-09",
+            "value": 397.0
+          },
+          {
+            "month": "2026-10",
+            "value": 403.0
+          }
+        ],
+        "forecast": {
+          "model": "Trailing 3-month mean",
+          "wape_pct": 7.0,
+          "backtest_months": 12,
+          "baseline_wape_pct": 12.5,
+          "points": [
+            {
+              "month": "2026-11",
+              "value": 430.0,
+              "low": 394.33,
+              "high": 465.67
+            },
+            {
+              "month": "2026-12",
+              "value": 430.0,
+              "low": 394.33,
+              "high": 465.67
+            },
+            {
+              "month": "2027-01",
+              "value": 430.0,
+              "low": 394.33,
+              "high": 465.67
             }
           ]
         }
@@ -1559,33 +1647,102 @@
   },
   "un": {
     "period": "202610",
-    "checked_at": "2026-12-23T16:20:12+00:00",
+    "checked_at": "2026-12-23T16:30:09+00:00",
     "values": {
-      "847130": 475929177.28,
       "847150": 1679997369.26,
       "850440": 160369168.66,
       "850760": 559408238.71,
       "850780": 975664.03,
-      "851713": 820437854.57,
-      "851762": 534586035.03,
-      "854143": 79190125.35
+      "853224": 923925.19,
+      "853400": 7995112.96,
+      "853669": 19897338.9,
+      "854129": 1292220.72,
+      "854143": 79190125.35,
+      "854231": 14885124.14,
+      "854232": 9134126.5,
+      "854239": 8949583.61
     },
     "previous_period": "202609",
     "previous": {
-      "847130": 367766717.59,
       "847150": 2313723537.06,
       "850440": 171777748.79,
       "850760": 377274632.69,
       "850780": 1379476.63,
-      "851713": 651943733.29,
-      "851762": 702480186.01,
-      "854143": 69433064.98
+      "853224": 801789.92,
+      "853400": 8806246.17,
+      "853669": 20415414.2,
+      "854129": 1098488.38,
+      "854143": 69433064.98,
+      "854231": 21869408.53,
+      "854232": 7588579.13,
+      "854239": 12024399.2
     }
   },
   "trends": {
-    "checked_at": "2026-12-23T16:19:53+00:00",
+    "checked_at": "2026-12-23T16:29:54+00:00",
     "total_feed_items": 10,
     "matches": []
   },
-  "errors": {}
+  "errors": {},
+  "cer": {
+    "checked_at": "2026-12-23T16:31:18+00:00",
+    "as_of": "30 November 2026",
+    "url": "https://cer.gov.au/markets/reports-and-data/small-scale-installation-postcode-data",
+    "battery_by_year": {
+      "2025": {
+        "states": {
+          "ACT": 3892,
+          "NSW": 70427,
+          "NT": 647,
+          "QLD": 38555,
+          "SA": 25530,
+          "TAS": 2291,
+          "VIC": 43644,
+          "WA": 22807
+        },
+        "total": 207793
+      },
+      "2026": {
+        "states": {
+          "ACT": 7849,
+          "NSW": 141091,
+          "NT": 847,
+          "QLD": 86804,
+          "SA": 43018,
+          "TAS": 4171,
+          "VIC": 80882,
+          "WA": 47549
+        },
+        "total": 412211
+      }
+    },
+    "solar_pv_by_year": {
+      "2001": 118,
+      "2002": 251,
+      "2003": 664,
+      "2004": 1089,
+      "2005": 1406,
+      "2006": 1115,
+      "2007": 3480,
+      "2008": 14064,
+      "2009": 62916,
+      "2010": 198208,
+      "2011": 360745,
+      "2012": 343320,
+      "2013": 200407,
+      "2014": 180139,
+      "2015": 141500,
+      "2016": 132697,
+      "2017": 174942,
+      "2018": 224852,
+      "2019": 284031,
+      "2020": 370320,
+      "2021": 377458,
+      "2022": 315717,
+      "2023": 333865,
+      "2024": 319182,
+      "2025": 273018,
+      "2026": 308572
+    }
+  }
 }

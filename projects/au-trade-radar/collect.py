@@ -1,4 +1,5 @@
 """AU Trade Radar. Public data only. No synthetic observations."""
+import html
 import argparse, datetime as dt, io, json, math, re, time, urllib.request, urllib.parse
 from pathlib import Path
 from xml.etree import ElementTree as ET
@@ -7,6 +8,7 @@ import openpyxl
 ROOT=Path(__file__).resolve().parent
 CAT=json.loads((ROOT/'catalog.json').read_text())
 ABS='https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/latest-release'
+CER='https://cer.gov.au/markets/reports-and-data/small-scale-installation-postcode-data'
 RSS='https://trends.google.com/trending/rss?geo=AU'
 UN='https://comtradeapi.un.org/public/v1/preview/C/M/HS'
 def now(): return dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
@@ -66,6 +68,35 @@ def parse_rss(blob):
             number=re.sub(r'[^0-9]','',traffic)
             items.append({'title':title,'traffic':traffic,'lower_bound':int(number) if number else None,'pub_date':item.findtext('pubDate'),'products':matched})
     return {'checked_at':now(),'total_feed_items':len(root.findall('./channel/item')),'matches':items}
+def parse_cer(blob):
+    source=blob.decode('utf-8')
+    as_of=re.search(r'This data is current as at\s+([^<.]+)',source,re.I)
+    if not as_of: raise ValueError('CER publication date missing')
+    def table(label):
+        match=re.search(re.escape(label)+r'.*?<table\b[^>]*>(.*?)</table>',source,re.I|re.S)
+        if not match: raise ValueError('CER table missing: '+label)
+        rows=[]
+        for row in re.findall(r'<tr\b[^>]*>(.*?)</tr>',match[1],re.I|re.S):
+            cols=[html.unescape(re.sub(r'<[^>]+>','',t)).strip() for t in re.findall(r'<t[dh]\b[^>]*>(.*?)</t[dh]>',row,re.I|re.S)]
+            if cols: rows.append(cols)
+        return rows
+    rows=table('Table 8: Small generation unit - Solar batteries')
+    states=['ACT','NSW','NT','QLD','SA','TAS','VIC','WA']
+    if rows[0]!=['Year',*states,'Total']: raise ValueError('CER state header changed')
+    by_year={}
+    for r in rows[1:]:
+        if re.fullmatch(r'\d{4}\*?',r[0]) and len(r)==10:
+            n=[int(i.replace(',','')) if i not in ('-','') else 0 for i in r[1:]]
+            if sum(n[:-1])!=n[-1]: raise ValueError('CER totals do not reconcile')
+            by_year[r[0].rstrip('*')]={'states':dict(zip(states,n[:-1])),'total':n[-1]}
+    if not by_year: raise ValueError('No CER battery observations')
+    annual=table('Table 1: Number of small-scale systems installed by year')
+    pv={}
+    for r in annual[1:]:
+        if len(r)==7 and re.fullmatch(r'\d{4}\*?',r[0]) and r[2] not in ('-',''):
+            pv[r[0].rstrip('*')]=int(r[2].replace(',',''))
+    if not pv: raise ValueError('No CER solar PV observations')
+    return {'checked_at':now(),'as_of':as_of[1].strip(),'url':CER,'battery_by_year':by_year,'solar_pv_by_year':pv}
 def parse_un(blob,period):
     r=json.loads(blob); result={}
     for row in r['data']:
@@ -82,7 +113,7 @@ def fetch_un(period):
 def main():
     p=argparse.ArgumentParser();p.add_argument('--seed-abs');p.add_argument('--seed-rss');p.add_argument('--seed-un');p.add_argument('--trade',action='store_true');a=p.parse_args()
     file=ROOT/'data.json'; old=json.loads(file.read_text()) if file.exists() else {}
-    data={'schema':1,'generated_at':now(),'catalog':CAT,'abs':old.get('abs'),'un':old.get('un'),'trends':old.get('trends'),'errors':dict(old.get('errors',{}))}
+    data={'schema':1,'generated_at':now(),'catalog':CAT,'abs':old.get('abs'),'un':old.get('un'),'trends':old.get('trends'),'cer':old.get('cer'),'errors':dict(old.get('errors',{}))}
     def run(key,fn):
         try:
             data[key]=fn()
@@ -90,6 +121,7 @@ def main():
         except Exception as e: data['errors'][key]=str(e)[:250];print(key,e)
     run('trends',lambda:parse_rss(Path(a.seed_rss).read_bytes() if a.seed_rss else get(RSS)))
     if a.trade or not data['abs']:
+        run('cer',lambda:parse_cer(get(CER)))
         run('abs',lambda:parse_abs(Path(a.seed_abs).read_bytes(),'https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/oct-2026/5368013b.xlsx') if a.seed_abs else fetch_abs())
         if data['abs']:
             period=data['abs']['period'].replace('-','')

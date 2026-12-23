@@ -6,7 +6,7 @@ Cecilia Yao | Supply chain × data analytics portfolio.
 A decision-support prototype for Australian imports of electronics, AI-related hardware and clean-energy equipment. No simulated market observations.
 
 ## Features
-- Eight HS 6-digit commodity groups, UN Comtrade world-to-Australia monthly import values in USD and previous-month growth.
+- Twelve HS 6-digit commodity groups, UN Comtrade world-to-Australia monthly import values in USD and previous-month growth.
 - Australia Google Trends Trending Now RSS, keyword-matched against a transparent product catalogue. A zero match is not zero demand; the feed only reports breakout searches and no match is invented.
 - ABS International Trade in Goods Table 13b, five years of broader SITC 3-digit monthly original customs-value history in million AUD. Each product is mapped to a broad contextual group, not a measured product-level demand series.
 - One- and three-month forecasts, seasonal-naive vs trailing 3-month mean selected via twelve expanding one-step backtests (WAPE); error bands are descriptive absolute-error quantiles, not calibrated probabilities. Short-horizon accuracy may differ.
@@ -31,3 +31,10 @@ The GitHub workflow requests a refresh every 30 minutes and checks official trad
 
 ## Limitations
 A real-time retail sales leaderboard, measured audience segmentation, and SKU sales forecasting require authorized marketplace/advertising/order data. No claims of that access are made. This is a market intelligence MVP, not a commercial inventory execution system or purchasing recommendation engine.
+
+## Electronics components and clean energy focus (v1.1)
+The tracked catalogue now prioritizes seven electronic component groups (processors/controllers, memory ICs, other ICs, transistors, bare PCBs, multilayer ceramic capacitors, plugs/sockets) plus five related computing and clean-energy groups. The app opens on the component category; selecting all shows all twelve. These are broad HS categories, not specific MPNs or AI-only trade.
+
+Procurement channels are external search links: DigiKey Australia, Mouser Australia, element14 Australia, eBay Australia (active and sold), Solar Juice, AC Solar Warehouse and Tradezone. Enter a part number to generate concurrent research links. No seller listing/transaction records, private trade quotes, or distributor market share are claimed. DigiKey, Mouser and element14 have official interfaces, but require authorization before automated data can be fetched. Vendor terms must be checked before any public data republication.
+
+The Australian Clean Energy Regulator (CER) public small-scale installation postcode data is checked with the daily trade refresh. Source: https://cer.gov.au/markets/reports-and-data/small-scale-installation-postcode-data. Counts are registered systems, not sales, installed stock or unique households, and the 12-month certificate creation period means recent observations are incomplete. The solar battery program starts July 2025. The app shows annual battery registrations by state and annual solar PV registrations as separate demand evidence.

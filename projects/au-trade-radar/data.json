@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-24T02:13:09+00:00",
+  "generated_at": "2026-12-24T02:22:42+00:00",
   "catalog": [
     {
       "id": "compute",
@@ -279,7 +279,7 @@
     }
   ],
   "abs": {
-    "checked_at": "2026-12-23T16:29:54+00:00",
+    "checked_at": "2026-12-24T02:22:43+00:00",
     "url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/oct-2026/5368013b.xlsx",
     "period": "2026-10",
     "groups": {
@@ -1647,7 +1647,7 @@
   },
   "un": {
     "period": "202610",
-    "checked_at": "2026-12-23T16:30:09+00:00",
+    "checked_at": "2026-12-24T02:23:16+00:00",
     "values": {
       "847150": 1679997369.26,
       "850440": 160369168.66,
@@ -1679,12 +1679,12 @@
     }
   },
   "trends": {
-    "checked_at": "2026-12-24T02:13:10+00:00",
+    "checked_at": "2026-12-24T02:22:42+00:00",
     "total_feed_items": 10,
     "matches": []
   },
   "cer": {
-    "checked_at": "2026-12-23T16:31:18+00:00",
+    "checked_at": "2026-12-24T02:22:42+00:00",
     "as_of": "30 November 2026",
     "url": "https://cer.gov.au/markets/reports-and-data/small-scale-installation-postcode-data",
     "battery_by_year": {

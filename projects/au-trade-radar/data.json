@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-25T01:45:55+00:00",
+  "generated_at": "2026-12-25T02:21:51+00:00",
   "catalog": [
     {
       "id": "compute",
@@ -1647,7 +1647,7 @@
   },
   "un": {
     "period": "202610",
-    "checked_at": "2026-12-24T02:23:16+00:00",
+    "checked_at": "2026-12-25T02:22:17+00:00",
     "values": {
       "847150": 1679997369.26,
       "850440": 160369168.66,
@@ -1679,12 +1679,12 @@
     }
   },
   "trends": {
-    "checked_at": "2026-12-25T01:45:56+00:00",
+    "checked_at": "2026-12-25T02:21:51+00:00",
     "total_feed_items": 10,
     "matches": []
   },
   "cer": {
-    "checked_at": "2026-12-24T02:22:42+00:00",
+    "checked_at": "2026-12-25T02:21:52+00:00",
     "as_of": "30 November 2026",
     "url": "https://cer.gov.au/markets/reports-and-data/small-scale-installation-postcode-data",
     "battery_by_year": {
@@ -1744,5 +1744,7 @@
       "2026": 308572
     }
   },
-  "errors": {}
+  "errors": {
+    "abs": "HTTP Error 503: Service Temporarily Unavailable"
+  }
 }

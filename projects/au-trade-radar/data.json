@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2027-01-01T01:51:31+00:00",
+  "generated_at": "2027-01-01T02:26:27+00:00",
   "catalog": [
     {
       "id": "compute",
@@ -1647,7 +1647,7 @@
   },
   "un": {
     "period": "202610",
-    "checked_at": "2026-12-31T02:21:50+00:00",
+    "checked_at": "2027-01-01T02:27:04+00:00",
     "values": {
       "847150": 1679997369.26,
       "850440": 160369168.66,
@@ -1679,12 +1679,12 @@
     }
   },
   "trends": {
-    "checked_at": "2027-01-01T01:51:31+00:00",
+    "checked_at": "2027-01-01T02:26:27+00:00",
     "total_feed_items": 10,
     "matches": []
   },
   "cer": {
-    "checked_at": "2026-12-31T02:20:54+00:00",
+    "checked_at": "2027-01-01T02:26:28+00:00",
     "as_of": "30 November 2026",
     "url": "https://cer.gov.au/markets/reports-and-data/small-scale-installation-postcode-data",
     "battery_by_year": {
